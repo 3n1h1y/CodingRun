@@ -1,8 +1,8 @@
 {
   "payload": {
     "type": "revocation",
-    "seq": 1796124688,
-    "issued_on": "2026-12-01 14:31",
+    "seq": 1796129540,
+    "issued_on": "2026-12-01 15:52",
     "revoked": [
       {
         "license_id": "995F6E4B0BCF7EFE",
@@ -11,5 +11,5 @@
       }
     ]
   },
-  "signature": "/JMUgZexQ4EbcQ1cwEeLF3ITusNVfXrl8v7aRMWanba3kqtWxzYjmt62islM1hgJ0rWQQIZUD15qWLFMilevDw=="
+  "signature": "3nktB5a1CoPMqASaiNV2LKlNxXHl726QHS0I+PhOVa11iZwA3dyn6xO/8iSwxl7jNqdYFgKUoP5sN1cmjJzzDw=="
 }
