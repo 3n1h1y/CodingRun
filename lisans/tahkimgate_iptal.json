@@ -1,0 +1,10 @@
+{
+  "payload": {
+    "type": "revocation",
+    "product": "TAHKIMGATE",
+    "seq": 2,
+    "issuedAt": 1796123633,
+    "revoked": []
+  },
+  "signature": "XzQTTn1pffiBP46uspL2sOgS1dZZ0UzvjDXndhKW8DV2saxUlHNujK5j2BNpMnlV8UO6V2ww-67Qy0-FGU1-jlwlZYuEvztUl25VtJJRkYxFZHi9NwH8JgFY22k05BdHIJ8_-YruXMLaZsFs1CPxfA6djapVcTnk1LcyWCWyRco6Tg-2fLv38DnGo8pJceTvQDyA6DzE_0XrjopO7r7QTXxrinbrKmDvVhtP-6hOX06nrJvdIzqwIeGRGXcMwpiqNOSJ-0PJcO9j3g53K04oG4FXRE0kZXKpRc--emA0RX2fL-378luqznCnr9dmQWaQvWqdb0nEBjt4D9w5uIQTnA"
+}
