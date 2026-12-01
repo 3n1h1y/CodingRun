@@ -1,0 +1,10 @@
+{
+  "payload": {
+    "type": "revocation",
+    "product": "IMZAGATE",
+    "seq": 1796130230,
+    "issuedAt": 1796130230,
+    "revoked": []
+  },
+  "signature": "nEfYxkXukSlHU1YBhdc2GQnXdmHjOJHdWveonJmRxU7mhItpBj0aP7Hl7QBNGoc8aeZjgggywACWqcK1sjbEBw"
+}
