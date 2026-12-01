@@ -2,9 +2,14 @@
   "payload": {
     "type": "revocation",
     "product": "IMZAGATE",
-    "seq": 1796130230,
-    "issuedAt": 1796130230,
-    "revoked": []
+    "seq": 1796130372,
+    "issuedAt": 1796130372,
+    "revoked": [
+      {
+        "i": "9f44705da3f6de104cfdb2271ab02035",
+        "at": 1796130372
+      }
+    ]
   },
-  "signature": "nEfYxkXukSlHU1YBhdc2GQnXdmHjOJHdWveonJmRxU7mhItpBj0aP7Hl7QBNGoc8aeZjgggywACWqcK1sjbEBw"
+  "signature": "qaOp0ERSYtauUuVIE6sUNcjv_-vrsv4F5CyWM-Wn4snFEAcsO1__6MINlau65k4IrYgUDZfAKj0_YrqF5dV5CQ"
 }
