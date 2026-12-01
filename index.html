@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>CodingRun</title>
+    <meta name="description" content="CodingRun; sigorta tahkim süreçleri için Gmail, HTS, SBM, Excel ve Google E-Tablo entegrasyonlu masaüstü otomasyon programları ve tek e-imzayla bütün ekibin çalıştığı TahkimGate portalını geliştirir.">
+    <meta name="theme-color" content="#0A1F3D">
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/android-chrome-192x192.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="CodingRun · Sigorta Tahkim Otomasyonları">
+    <meta property="og:description" content="Gmail, HTS, SBM, Excel ve Google E-Tablo ile çalışan masaüstü otomasyon programları ve ekip portalı TahkimGate.">
+    <meta property="og:image" content="https://codingrun.com.tr/assets/brand/og-image.jpg">
+    <meta property="og:url" content="https://codingrun.com.tr/">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<!--BODY-START-->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo" aria-label="CodingRun ana sayfa"><picture><source srcset="assets/brand/cr_icon_dark.png" media="(prefers-color-scheme: dark)"><img src="assets/brand/cr_icon_light.png" alt="" class="logo-img" width="77" height="34"></picture><span class="wordmark">Coding<b>Run</b></span></a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#hero" class="nav-item active">Ana Sayfa</a>
+                <a href="#about" class="nav-item">Hakkımızda</a>
+                <a href="#services" class="nav-item">Hizmetler</a>
+                <a href="#projects" class="nav-item">Programlar</a>
+                <a href="#tahkimgate" class="nav-item">TahkimGate</a>
+                <a href="#imzagate" class="nav-item">İmzaGate</a>
+                <a href="#akrim" class="nav-item">AKRİM Ailesi</a>
+                <a href="#workflow" class="nav-item">Süreç</a>
+                <a href="#contact" class="btn btn-primary btn-nav">İletişime Geç <i class="fa-solid fa-arrow-right-long"></i></a>
+            </nav>
+            <button class="mobile-toggle" id="menuToggle" aria-label="Menü" aria-expanded="false"><i class="fa-solid fa-bars-staggered"></i></button>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="container grid-2">
+            <div class="hero-text">
+                <div class="badge"><span class="badge-dot"></span> Sigorta Tahkim Otomasyonları</div>
+                <h1>Tekrarlayan İşi Koda, <br><span class="gradient-text">Kontrolü Size Bırakıyoruz</span></h1>
+                <p class="hero-subtext">CodingRun; hukuk büroları ve operasyon ekipleri için Gmail, HTS, SBM, Excel ve Google E-Tablo ile çalışan masaüstü otomasyon programları geliştirir. Program emin olmadığı yerde durur ve sizin onayınızı bekler.</p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary btn-lg">Programları İncele <i class="fa-solid fa-chevron-right"></i></a>
+                    <a href="#contact" class="btn btn-outline btn-lg"><i class="fa-regular fa-calendar-check"></i> Demo Talep Et</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num">14</span>
+                        <span class="stat-label">Aktif kullanılan program</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">5</span>
+                        <span class="stat-label">Entegre sistem: Gmail · HTS · SBM · Excel · E-Tablo</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <picture><source srcset="assets/brand/cr_icon_dark.png" media="(prefers-color-scheme: dark)"><img src="assets/brand/cr_icon_light.png" alt="" class="hero-mascot" width="150" height="66"></picture>
+                <div class="window-card">
+                    <div class="window-bar">
+                        <div class="window-buttons"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span></div>
+                        <span class="window-title"><i class="fa-regular fa-file-code"></i> tahkim-akisi.py</span>
+                    </div>
+                    <div class="window-code">
+<pre><code><span class="c-keyword">from</span> codingrun <span class="c-keyword">import</span> Akis
+
+akis = Akis(
+    kaynak=<span class="c-string">"Gmail"</span>,
+    hedef=[<span class="c-string">"HTS"</span>, <span class="c-string">"SBM"</span>],
+    rapor=[<span class="c-string">"Excel"</span>, <span class="c-string">"Google E-Tablo"</span>],
+    belirsizse_dur=<span class="c-boolean">True</span>,
+)
+
+<span class="c-comment"># Ara kararı oku, dosyayı bul, yükle, raporla</span>
+akis.calistir(<span class="c-string">"AKRİM"</span>, <span class="c-string">"KATİP"</span>, <span class="c-string">"MUHTAR"</span>)
+
+<span class="c-comment"># Ekip tek e-imzayla, tarayıcıdan çalışır</span>
+TahkimGate.sira(<span class="c-string">"İtiraz"</span>, <span class="c-string">"Islah"</span>, <span class="c-string">"Online Başvuru"</span>)</code></pre>
+                    </div>
+                    <div class="window-footer"><i class="fa-solid fa-check"></i> İşlem doğrulandı · Excel güncellendi</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">KURUMSAL YAKLAŞIM</span>
+                <h2>Mühendislik Disiplini ile Dijital Dönüşüm</h2>
+                <p>Büroların günlük dosya trafiğini, yanlış dosyaya işlem riskini azaltan ve her adımı kayıt altına alan yazılımlarla yönetiyoruz.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card about-card">
+                    <div class="card-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3>Sahadan Gelen Tasarım</h3>
+                    <p>Her program gerçek bir büro iş akışından çıktı. Ekranlar, adımlar ve uyarılar o işi yapan kişinin diliyle kurgulanır.</p>
+                </div>
+                <div class="card about-card">
+                    <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Kontrollü Otomasyon</h3>
+                    <p>Eşleşme belirsizse, mükerrer kayıt varsa ya da tutar uyuşmuyorsa program işlemi durdurur ve kullanıcı onayı ister.</p>
+                </div>
+                <div class="card about-card">
+                    <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>İzlenebilir Kayıt</h3>
+                    <p>Yapılan her işlem Excel, Google E-Tablo veya kalıcı işlem defterine yazılır. Kim, neyi, ne zaman yaptı belli olur.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub-title">HİZMETLERİMİZ</span>
+                <h2>İşletmenizi Öne Çıkaracak Yazılım Hizmetleri</h2>
+            </div>
+            <div class="grid-3">
+                <div class="service-box">
+                    <div class="box-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Özel Yazılım Geliştirme</h3>
+                    <p>İş modelinize birebir uyan, modüler ve genişletilebilir masaüstü ve web uygulamaları.</p>
+                    <ul class="box-list">
+                        <li><i class="fa-solid fa-check"></i> Masaüstü Kontrol Panelleri</li>
+                        <li><i class="fa-solid fa-check"></i> API Mimarisi ve Entegrasyon</li>
+                    </ul>
+                </div>
+                <div class="service-box featured">
+                    <div class="featured-badge">Öne Çıkan</div>
+                    <div class="box-icon"><i class="fa-solid fa-gears"></i></div>
+                    <h3>Süreç ve İş Otomasyonları</h3>
+                    <p>E-posta, PDF, portal ve tablo arasında gidip gelen rutin işleri tek ekrandan yürüten akıllı botlar.</p>
+                    <ul class="box-list">
+                        <li><i class="fa-solid fa-check"></i> PDF Okuma ve Veri Ayrıştırma</li>
+                        <li><i class="fa-solid fa-check"></i> Gmail, HTS ve SBM Entegrasyonu</li>
+                    </ul>
+                </div>
+                <div class="service-box">
+                    <div class="box-icon"><i class="fa-solid fa-display"></i></div>
+                    <h3>Web ve Mobil Platformlar</h3>
+                    <p>Arama motorlarıyla uyumlu, hızlı ve tüm cihazlarda düzgün çalışan web siteleri ve portallar.</p>
+                    <ul class="box-list">
+                        <li><i class="fa-solid fa-check"></i> UI/UX Tasarım Odaklı</li>
+                        <li><i class="fa-solid fa-check"></i> SEO ve Hız Optimizasyonu</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="projects-top">
+                <div class="section-header">
+                    <span class="sub-title">PROGRAMLAR</span>
+                    <h2>Geliştirdiğimiz ve Kullandığımız Çözümler</h2>
+                    <p>Sigorta tahkim dosyalarının indirme, yükleme, ödeme ve yazışma adımlarını üstlenen 14 program.</p>
+                </div>
+                <div class="filter-bar" id="filterBar" role="group" aria-label="Program kategorisi">
+                    <button class="filter-btn active" data-filter="all">Tümü<span class="count">15</span></button>
+                    <button class="filter-btn" data-filter="indirme">Belge İndirme<span class="count">4</span></button>
+                    <button class="filter-btn" data-filter="yukleme">Dekont ve Yükleme<span class="count">4</span></button>
+                    <button class="filter-btn" data-filter="akis">İş Akışı ve Yazışma<span class="count">5</span></button>
+                    <button class="filter-btn" data-filter="altyapi">Ekip Altyapısı<span class="count">2</span></button>
+                </div>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid">
+                <article class="project-card" data-cat="akis">
+                    <div class="project-header"><span class="project-type">İş Akışı Otomasyonu</span><div class="project-icon app"><img src="assets/katip_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>KATİP</h3>
+                    <div class="project-tagline">Ara Karar İş Akışı ve Dosya Otomasyonu</div>
+                    <p class="desc">Gmail'e gelen ara kararları toplar, PDF'ten konuyu ve bilirkişi ücretini okur, HTS'de doğru dosyayı bulup kararı yükler. Yapılan işlemleri Excel ve Google E-Tablo'ya raporlar.</p>
+                    <div class="project-tags"><span>Gmail API</span><span>PDF Analizi</span><span>HTS</span><span>Google Sheets</span></div>
+                </article>
+
+                <article class="project-card" data-cat="indirme">
+                    <div class="project-header"><span class="project-type">Belge İndirme</span><div class="project-icon app"><img src="assets/akrim_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>AKRİM</h3>
+                    <div class="project-tagline">Ara Karar ve Rapor İndirme Merkezi</div>
+                    <p class="desc">Tahkim bildirim maillerinden esas numarasını ve doğrulama kodunu bulur, ara karar ve bilirkişi raporlarını SBM'den indirir, doğru adla yıl/ay/gün klasörlerine kaydeder.</p>
+                    <div class="project-tags"><span>Python</span><span>Gmail API</span><span>Playwright</span><span>Arşivleme</span></div>
+                </article>
+
+                <article class="project-card" data-cat="indirme">
+                    <div class="project-header"><span class="project-type">Belge İndirme</span><div class="project-icon app"><img src="assets/akrim_sc_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>AKRİM SC</h3>
+                    <div class="project-tagline">Sigorta Şirketi Cevabı İndirme Merkezi</div>
+                    <p class="desc">Sigorta şirketlerinin dosyalara verdiği cevapları bildirim maillerinden tespit eder, tahkim sorgusu ve SBM belge doğrulamasıyla indirip arşive kaydeder. TahkimGate'in açık tuttuğu büro oturumunu kullanır; indirmeler arka planda sürer.</p>
+                    <div class="project-tags"><span>Gmail API</span><span>TahkimGate</span><span>SBM</span><span>Arşivleme</span></div>
+                </article>
+
+                <article class="project-card" data-cat="indirme">
+                    <div class="project-header"><span class="project-type">Belge İndirme</span><div class="project-icon app"><img src="assets/akrim_kep_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>AKRİM KEP</h3>
+                    <div class="project-tagline">KEP Karar İndirme Merkezi</div>
+                    <p class="desc">KEP hesabına gelen karar iletilerini okur, e-imza ile girişi kendisi yapar ve kararları SBM belge doğrulamasıyla indirir. Konusuz kararları KONUSUZ, bedeni dosyaları BEDENİ önekiyle adlandırır; acil dosyalar için anında uyarır.</p>
+                    <div class="project-tags"><span>KEP</span><span>e-İmza</span><span>PDF Analizi</span><span>Telegram</span></div>
+                </article>
+
+                <article class="project-card" data-cat="indirme">
+                    <div class="project-header"><span class="project-type">Belge İndirme</span><div class="project-icon app"><img src="assets/akrim_evrak_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>AKRİM EVRAK</h3>
+                    <div class="project-tagline">Sigorta Evrakı İndirme Merkezi</div>
+                    <p class="desc">Sigorta şirketinin dosyaya yüklediği evrakları "Evrak Eklenmesi" maillerinden yakalar ve bağlantıdan doğrudan indirir. Dosyayı başvuru sahibi, esas no ve belge adıyla adlandırır; büronun kendi yüklediği evrakları atlar.</p>
+                    <div class="project-tags"><span>Python</span><span>Gmail API</span><span>Arşivleme</span><span>Telegram</span></div>
+                </article>
+
+                <article class="project-card" data-cat="yukleme">
+                    <div class="project-header"><span class="project-type">Dekont Yükleme</span><div class="project-icon app"><img src="assets/dayi_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>DAYI</h3>
+                    <div class="project-tagline">Dekont Aktarım ve Yükleme İşçisi</div>
+                    <p class="desc">Bilirkişi ödeme dekontlarını esas numarasıyla Excel listesine bağlar; HTS'de normal dosyayı esas, itiraz dosyasını sistem numarasıyla bulur. Dekontu Tahkim Birimi'ne yükler, ödeme türünü ve tutarı girer, HTS'de doğrulanan satırı Excel'de yeşile boyar.</p>
+                    <div class="project-tags"><span>Python</span><span>Playwright</span><span>HTS</span><span>Excel</span></div>
+                </article>
+
+                <article class="project-card" data-cat="yukleme">
+                    <div class="project-header"><span class="project-type">Dekont ve Bildirim</span><div class="project-icon app"><img src="assets/muhtar_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>MUHTAR</h3>
+                    <div class="project-tagline">Bilirkişi Ücreti Dekont Asistanı</div>
+                    <p class="desc">Bilirkişi listesindeki her satırı dekontuyla eşleştirir, dekontu TahkimGate oturumuyla SBM'ye yükler, THK-GL evrak numarasını kaydeder ve hakeme Gmail ile gönderir. Sonucu belirsiz kalan yükleme başarılı sayılmaz; kalıcı işlem defteri aynı dekontun iki kez gönderilmesini engeller.</p>
+                    <div class="project-tags"><span>TahkimGate</span><span>Playwright</span><span>Gmail API</span><span>Excel</span></div>
+                    <a href="#muhtar" class="more">Ekranı ve özellikleri gör <i class="fa-solid fa-arrow-down"></i></a>
+                </article>
+
+                <article class="project-card" data-cat="akis">
+                    <div class="project-header"><span class="project-type">Belge ve Hakem Yazışması</span><div class="project-icon app"><img src="assets/maviposta_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>MAVİPOSTA</h3>
+                    <div class="project-tagline">Tahkim Belge ve Hakem Yazışma Merkezi</div>
+                    <p class="desc">Excel listesindeki dosyaları PDF'lerle eşleştirir, belgeleri SBM'ye yükler, evrak numarasıyla hakeme e-posta gönderir ve sonucu Excel'e işler. Kapanıp açıldığında kaldığı yerden devam eder.</p>
+                    <div class="project-tags"><span>Playwright</span><span>Gmail API</span><span>SQLite</span><span>Excel</span></div>
+                    <a href="#maviposta" class="more">Ekranı ve özellikleri gör <i class="fa-solid fa-arrow-down"></i></a>
+                </article>
+
+                <article class="project-card" data-cat="altyapi">
+                    <div class="project-header"><span class="project-type">Ekip Altyapısı</span><div class="project-icon app"><img src="assets/tahkimgate_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>TahkimGate</h3>
+                    <div class="project-tagline">Bir e-imza, bütün ekip</div>
+                    <p class="desc">Büronun SBM tahkim oturumunu e-imzanın takılı olduğu tek bir sunucu bilgisayarda açık tutar. Ekip, kurulum yapmadan tarayıcıdan çalışır; her işlem kullanıcı bazında kayıt altına alınır.</p>
+                    <div class="project-tags"><span>Sunucu / Portal</span><span>e-İmza</span><span>Ofis Ağı / VPN</span><span>İşlem Kaydı</span></div>
+                    <a href="#tahkimgate" class="more">Ekranları ve modülleri gör <i class="fa-solid fa-arrow-down"></i></a>
+                </article>
+
+                <article class="project-card" data-cat="altyapi">
+                    <div class="project-header"><span class="project-type">Ekip Altyapısı</span><div class="project-icon app"><img src="assets/imzagate_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>İmzaGate</h3>
+                    <div class="project-tagline">Bir UYAP oturumu, bütün ekip</div>
+                    <p class="desc">Avukat UYAP'a ofisteki sunucu bilgisayarda bir kez girer; ekip aynı oturumla tarayıcıdan, her biri kendi kullanıcı adı ve yetkisiyle çalışır. UDF evraklar sunucudaki e-imzayla, avukatın onayıyla imzalanır.</p>
+                    <div class="project-tags"><span>UYAP</span><span>e-İmza</span><span>Yetkilendirme</span><span>İşlem Kaydı</span></div>
+                    <a href="#imzagate" class="more">Ekranları ve özellikleri gör <i class="fa-solid fa-arrow-down"></i></a>
+                </article>
+
+                <article class="project-card" data-cat="yukleme">
+                    <div class="project-header"><span class="project-type">Harç Dekontu Yükleme</span><div class="project-icon app"><img src="assets/uploadhub_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>UploadHub Tahkim Harç</h3>
+                    <div class="project-tagline">Başvuru Harcı Dekont Yükleyici</div>
+                    <p class="desc">Excel veya başvuru CSV'sindeki ödeme koduna göre harç dekontunu bulur. Farklı bankaların dekontlarını, taranmış olanları OCR ile okur; ödeme kodu ya da esas no ve tutar tutmazsa yüklemez. Uyuşan dekontu HTS Gider Dekontları'na yükler ve satırı işaretler.</p>
+                    <div class="project-tags"><span>Electron</span><span>Python</span><span>OCR</span><span>HTS</span></div>
+                </article>
+
+                <article class="project-card" data-cat="yukleme">
+                    <div class="project-header"><span class="project-type">Ücret İadesi</span><div class="project-icon app"><img src="assets/dekont_iade_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>Dekont İade</h3>
+                    <div class="project-tagline">Bilirkişi Ücreti İade Merkezi</div>
+                    <p class="desc">İade dilekçesini şablondan hazırlar, dekont ve vekaletnameyi ekleyip TahkimGate oturumuyla SBM'ye yükler, THK-GL numarasını yakalar. Dilekçeyi e-postayla gönderir, kaydı Google E-Tablo'ya işler.</p>
+                    <div class="project-tags"><span>TahkimGate</span><span>Word Şablonu</span><span>Gmail API</span><span>Google Sheets</span></div>
+                    <a href="#dekont-iade" class="more">Ekranı ve özellikleri gör <i class="fa-solid fa-arrow-down"></i></a>
+                </article>
+
+                <article class="project-card" data-cat="akis">
+                    <div class="project-header"><span class="project-type">Hakem Bildirimi</span><div class="project-icon"><i class="fa-solid fa-user-clock"></i></div></div>
+                    <h3>MAZERET</h3>
+                    <div class="project-tagline">Tahkim Hakem Bildirim Merkezi</div>
+                    <p class="desc">Komisyondan gelen ara kararları Gmail'de tarar, esas numarasını E-Tablo ve kalıcı hakem rehberiyle eşleştirir. Eksik alıcı ve ekleri kontrol eder, hakemlere mazeret talebini sabit eklerle gönderir.</p>
+                    <div class="project-tags"><span>Gmail API</span><span>Google Sheets</span><span>PDF</span><span>Hakem Rehberi</span></div>
+                </article>
+
+                <article class="project-card" data-cat="akis">
+                    <div class="project-header"><span class="project-type">Vekil Kaydı Bildirimi</span><div class="project-icon app"><img src="assets/tahkimvekil_ikon.png" alt="" width="40" height="40"></div></div>
+                    <h3>TAHKİMVEKİL</h3>
+                    <div class="project-tagline">Tahkim Vekil Kayıt Bildirim Merkezi</div>
+                    <p class="desc">Gmail'deki bilirkişi raporu bildirimlerinden esası ve koordinatör hakemi okur, büronun vekil kaydını SBM'de yalnızca sorgular. Kayıt yoksa hakeme vekil kaydı talebini sabit eklerle gönderir; sonuç belirsizse mail göndermez.</p>
+                    <div class="project-tags"><span>Python</span><span>Gmail API</span><span>Playwright</span><span>TahkimGate</span></div>
+                </article>
+
+                <article class="project-card" data-cat="akis">
+                    <div class="project-header"><span class="project-type">E-posta Yönlendirme</span><div class="project-icon"><i class="fa-solid fa-share-from-square"></i></div></div>
+                    <h3>SMM Yönlendirici</h3>
+                    <div class="project-tagline">Etiket Bazlı Otomatik E-posta Yönlendirme</div>
+                    <p class="desc">Gmail'de belirlenen etiketteki serbest meslek makbuzu e-postalarını tanımlı adrese iletir ve işlenenleri "Yönlendirildi" olarak etiketler. Şifre saklamaz, Google izniyle çalışır.</p>
+                    <div class="project-tags"><span>Python</span><span>Gmail API</span><span>OAuth</span><span>Etiketleme</span></div>
+                </article>
+            </div>
+
+            <p class="projects-note"><i class="fa-solid fa-circle-info"></i> Programlar bağımsız yazılımlardır. Sigorta Tahkim Komisyonu, SBM, UYAP, Adalet Bakanlığı veya e-Devlet ile resmi bir bağlantıları yoktur. Kullanıcı bilgileri yalnızca programın kurulu olduğu bilgisayarda tutulur.</p>
+        </div>
+    </section>
+
+
+    <section id="tahkimgate" class="tg-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="tg-head"><img src="assets/tahkimgate_ikon.png" alt="" width="64" height="64"><span class="sub-title" style="margin:0">TAHKİMGATE</span></div>
+                <h2>Bir e-İmza, Bütün Ekip</h2>
+                <p>TahkimGate, büronun SBM tahkim oturumunu e-imzanın takılı olduğu tek bir sunucu bilgisayarda açık tutar. Avukatlar ve operasyon ekibi ofis ağından ya da VPN'den tarayıcıyla bağlanır; formu doldurur, gönderir. Sunucu işleri sırayla SBM'ye işler, sonuç "Gönderilenler" listesine düşer.</p>
+            </div>
+
+            <div class="tg-stats">
+                <div class="tg-stat"><b>1</b><span>e-imza, tek sunucu bilgisayar</span></div>
+                <div class="tg-stat"><b>4</b><span>Hazırla-Gönder modülü</span></div>
+                <div class="tg-stat"><b>0</b><span>Kullanıcı bilgisayarında kurulum</span></div>
+                <div class="tg-stat"><b>Çoklu</b><span>Büro: tek sunucuda ayrı oturum ve kayıt</span></div>
+            </div>
+
+            <div class="showcase" style="--accent:#1E5FA8">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">TahkimGate — Çalışma alanı</span></div>
+                    <a href="assets/ekran_tahkimgate.webp" class="zoom" aria-label="TahkimGate çalışma alanını büyüt"><img src="assets/ekran_tahkimgate_kucuk.webp" alt="TahkimGate çalışma alanı: Online Başvuru, Islah, İtiraz, Belge Gönderimi, Sorgu Merkezi ve Baro Pulu Sorgu kartları" loading="lazy" width="960" height="500"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <div class="sc-head"><img src="assets/tahkimgate_ikon.png" alt=""><div><h3>TahkimGate</h3><span>Büro içi tahkim portalı</span></div></div>
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-signature"></i><div><b>Oturum tek yerde açık</b>e-İmza girişini kullanıcı sunucuda bir kez yapar; ekip aynı oturumla çalışır. SBM oturumu düşerse işler kaybolmaz, oturum gelince sırayla devam eder.</div></li>
+                        <li><i class="fa-solid fa-paper-plane"></i><div><b>Hazırla-Gönder</b>Online Başvuru, Islah / Bedel Artırım, İtiraz Başvurusu ve Online Belge Gönderimi formdan yapılır; kimse sıra beklemez, sunucu işleri sırayla SBM'ye işler.</div></li>
+                        <li><i class="fa-solid fa-magnifying-glass"></i><div><b>Sorgu Merkezi</b>Başvuru ve itiraz sorgusu, sigorta şirketi cevabı ve baro pulu kontrolü tek ekranda.</div></li>
+                        <li><i class="fa-solid fa-users"></i><div><b>Modül sırası ve bildirim</b>Aynı modülü başka biri kullanıyorsa sıra gösterilir; sıra gelince ekrana ve Windows'a bildirim düşer.</div></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="showcase reverse" style="--accent:#16A37A">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">TahkimGate — Online İtiraz · Taslaklar</span></div>
+                    <a href="assets/ekran_tahkimgate_taslak.webp" class="zoom" aria-label="İtiraz taslakları ekranını büyüt"><img src="assets/ekran_tahkimgate_taslak_kucuk.webp" alt="Online İtiraz taslakları: başvuru no, itiraz konusu, tebliğe göre son gün, hazırlayan" loading="lazy" width="960" height="365"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran. Son gün tebliğ tarihine göre hesaplanır; yalnız bilgidir.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-file-pen"></i><div><b>Taslaklar</b>İtiraz ve ıslah formu dosyalarıyla birlikte saklanır; biri hazırlar, ekipten başkası gönderir. Hazırlayan ve gönderen ayrı ayrı kayıtlı kalır.</div></li>
+                        <li><i class="fa-solid fa-calendar-day"></i><div><b>Süre bilgisi</b>İtirazda tebliğe göre son gün, başvuruda tahkime en erken tarih; hafta sonu, resmî tatil ve arife hesaba katılır.</div></li>
+                        <li><i class="fa-solid fa-shield-halved"></i><div><b>Kontrollü gönderim</b>SBM'de aynı esasa kayıt varsa ikinci kez göndermez; belge türü dosya adından seçilir, kullanıcı değiştirebilir.</div></li>
+                        <li><i class="fa-solid fa-bell"></i><div><b>Kayıt ve uyarı</b>Her işlem kullanıcı bazında kayda geçer. Oturum düşmesi, e-posta bağlantısı ya da gönderim sorunu Telegram'a bildirilir.</div></li>
+                    </ul>
+                    <div class="tg-mods"><span><i class="fa-solid fa-lock"></i>e-Devlet şifresi sunucuda, Windows'un şifreli deposunda</span><span><i class="fa-solid fa-hand"></i>Ödeme adımları kullanıcıda kalır</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="imzagate" class="tg-section ig-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="tg-head"><img src="assets/imzagate_ikon.png" alt="" width="64" height="64"><span class="sub-title" style="margin:0">İMZAGATE</span></div>
+                <h2>Bir UYAP Oturumu, Bütün Ekip</h2>
+                <p>İmzaGate, avukatın UYAP Avukat Portalı oturumunu ofisteki tek bir sunucu bilgisayarda açık tutar. Ekip aynı ağdan tarayıcıyla bağlanır; her kullanıcı kendi adı ve yetkisiyle dosya sorgular, evrak görüntüler ve indirir. UDF evraklar sunucuya takılı e-imzayla imzalanır.</p>
+            </div>
+
+            <div class="tg-stats">
+                <div class="tg-stat"><b>1</b><span>UYAP oturumu, tek sunucu bilgisayar</span></div>
+                <div class="tg-stat"><b>12</b><span>Kullanıcı bazında işlem yetkisi</span></div>
+                <div class="tg-stat"><b>0</b><span>Kullanıcı bilgisayarında kurulum</span></div>
+                <div class="tg-stat"><b>Onaylı</b><span>İmza: varsayılan olarak her evrakta avukat onayı</span></div>
+            </div>
+
+            <div class="showcase" style="--accent:#8E2A3B">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">İmzaGate Server — Ana ekran</span></div>
+                    <a href="assets/ekran_imzagate.webp" class="zoom" aria-label="İmzaGate ana ekranını büyüt"><img src="assets/ekran_imzagate_kucuk.webp" alt="İmzaGate Server ana ekranı: Merkezi UYAP Oturumu, E-İmza Oturumu, Bağlı Kullanıcılar ve Sistem Logu" loading="lazy" width="960" height="607"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <div class="sc-head"><img src="assets/imzagate_ikon.png" alt=""><div><h3>İmzaGate</h3><span>Ofis içi UYAP ve e-imza sunucusu</span></div></div>
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-building-columns"></i><div><b>Merkezi UYAP oturumu</b>Avukat UYAP'a sunucuda kendisi girer. UYAP çerezleri sunucudan çıkmaz; kullanıcıların tarayıcısına yalnız İmzaGate oturumu verilir.</div></li>
+                        <li><i class="fa-solid fa-user-shield"></i><div><b>Kullanıcı ve yetki</b>Dosya sorgulama, safahat, evrak indirme, evrak gönderme, harç/ödeme gibi 12 işlem yetkisi kullanıcı bazında verilir ve her istekte sunucuda denetlenir.</div></li>
+                        <li><i class="fa-solid fa-gauge-simple"></i><div><b>Güvenli Mod</b>Otomatik yenileme yok; aynı sorgu UYAP'a bir kez gider, aynı işlem iki kez gönderilmez. UYAP yoğunluk bildirirse trafik kendiliğinden duraklar.</div></li>
+                        <li><i class="fa-solid fa-list-check"></i><div><b>Bağlı kullanıcılar ve kayıt</b>Kimin hangi bilgisayardan bağlı olduğu ve son işlemi görünür; bağlantı tek tuşla kesilir. Her işlem kullanıcı bazında loga düşer.</div></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="showcase reverse" style="--accent:#C47A45">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">İmzaGate — İmza onayı</span></div>
+                    <a href="assets/ekran_imzagate_onay.webp" class="zoom" aria-label="İmza onayı ekranını büyüt"><img src="assets/ekran_imzagate_onay_kucuk.webp" alt="İmza onayı penceresi: isteyen kullanıcı, evrak adı, evrak metni, Reddet ve Onayla ve İmzala düğmeleri" loading="lazy" width="960" height="607"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran. Avukat evrakın metnini görerek onaylar ya da reddeder.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-file-signature"></i><div><b>Evrak İmzala</b>Kullanıcı UDF evrakı tarayıcıdan gönderir; evrak sunucuya takılı e-imzayla imzalanır, imzalı hali kullanıcının bilgisayarına iner.</div></li>
+                        <li><i class="fa-solid fa-key"></i><div><b>İmza oturumu</b>Avukat PIN'i sunucuda bir kez girer; oturum belirlenen süre kadar açık kalır. Kart çıkarılınca ya da süre dolunca kendiliğinden kapanır.</div></li>
+                        <li><i class="fa-solid fa-user-check"></i><div><b>Her imzada onay</b>Varsayılan olarak her istek sunucuda onay penceresine düşer; avukat evrakı okuyup onaylar ya da gerekçesiyle reddeder.</div></li>
+                        <li><i class="fa-solid fa-file-shield"></i><div><b>UYAP UDF biçiminde</b>İmza, UYAP'ın UDF evrak imzasıyla aynı yapıda üretilir. Zaten imzalı evrak yeniden imzalanmaz.</div></li>
+                    </ul>
+                    <div class="tg-mods"><span><i class="fa-solid fa-lock"></i>PIN hiçbir yere kaydedilmez</span><span><i class="fa-solid fa-cookie-bite"></i>UYAP çerezleri sunucuda kalır</span><span><i class="fa-solid fa-user-lock"></i>E-imza yetkisi kullanıcı bazında</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="akrim" class="akrim-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">AKRİM AİLESİ</span>
+                <h2>Dört Kanal, Dört Renk, Tek Arşiv</h2>
+                <p>Tahkim belgeleri büroya dört farklı yoldan gelir: komisyon bildirim maili, sigorta şirketi cevabı, KEP iletisi ve sigorta şirketinin dosyaya eklediği evrak. AKRİM ailesi her kanalı ayrı bir programla izler; programlar renginden tanınır.</p>
+            </div>
+
+            <div class="family-icons" aria-hidden="true">
+                <div class="fam"><img src="assets/akrim_ikon.png" alt=""><span>AKRİM</span><small>Ara karar ve rapor</small></div>
+                <div class="fam"><img src="assets/akrim_sc_ikon.png" alt=""><span>AKRİM SC</span><small>Sigorta şirketi cevabı</small></div>
+                <div class="fam"><img src="assets/akrim_kep_ikon.png" alt=""><span>AKRİM KEP</span><small>KEP kararları</small></div>
+                <div class="fam"><img src="assets/akrim_evrak_ikon.png" alt=""><span>AKRİM EVRAK</span><small>Sigorta evrakı</small></div>
+            </div>
+
+            <div class="showcase" id="akrim-kep" style="--accent:#7c4ddb">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">AKRİM KEP — KEP Karar İndirme Merkezi</span></div>
+                    <a href="assets/ekran_akrim_kep.webp" class="zoom" aria-label="AKRİM KEP ekranını büyüt"><img src="assets/ekran_akrim_kep_kucuk.webp" alt="AKRİM KEP ana ekranı: indirilen kararlar listesi ve acil karar uyarısı" loading="lazy" width="960" height="467"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran. Acil bir karar indiğinde program ekranında uyarı kartı çıkar.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <div class="sc-head"><img src="assets/akrim_kep_ikon.png" alt=""><div><h3>AKRİM KEP</h3><span>KEP Karar İndirme Merkezi</span></div></div>
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-signature"></i><div><b>E-imza ile otomatik giriş</b>KEP girişini arka planda yapar, PIN'i e-imza penceresine kendisi yazar. Giriş bir kez başarısız olursa kart kilitlenmesin diye otomatik PIN'i durdurur.</div></li>
+                        <li><i class="fa-solid fa-scale-balanced"></i><div><b>KONUSUZ işareti</b>Karar metnini okur; esasa ilişkin hüküm "karar verilmesine yer olmadığına" ise dosya adının başına KONUSUZ ekler. 1.200'ü aşkın gerçek konusuz karar üzerinde test edildi.</div></li>
+                        <li><i class="fa-solid fa-bell"></i><div><b>Acil şirket ve avukat listesi</b>Seçilen sigorta şirketlerinin ya da vekillerin kararları ACİL klasörüne iner; Telegram'a ve program ekranına uyarı düşer.</div></li>
+                        <li><i class="fa-solid fa-folder-tree"></i><div><b>Tek klasör, okunur dosya adı</b>Kararlar gün klasörüne iner, bedeni dosyalar BEDENİ önekiyle ayrılır; itiraz kararları ayrıca adlandırılır.</div></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="showcase reverse" id="akrim-ana" style="--accent:#1e8fff">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">AKRİM — Ara Karar ve Rapor İndirme Merkezi</span></div>
+                    <a href="assets/ekran_akrim.webp" class="zoom" aria-label="AKRİM ekranını büyüt"><img src="assets/ekran_akrim_kucuk.webp" alt="AKRİM ana ekranı: ara karar indirme listesi" loading="lazy" width="960" height="467"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <div class="sc-head"><img src="assets/akrim_ikon.png" alt=""><div><h3>AKRİM</h3><span>Ara Karar ve Rapor İndirme Merkezi</span></div></div>
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-envelope-open-text"></i><div><b>Bildirim mailinden belgeye</b>Komisyon mailinden esas numarasını ve doğrulama kodunu bulur, ara karar ve bilirkişi raporunu SBM'den indirir.</div></li>
+                        <li><i class="fa-solid fa-key"></i><div><b>Captcha ve e-Devlet girişi</b>Doğrulama kodu ekranını ve e-Devlet girişini kendisi geçer; oturum açıkken indirmeler arka planda sürer.</div></li>
+                        <li><i class="fa-solid fa-stethoscope"></i><div><b>Sorun Giderme penceresi</b>Tek tuşla internet, site erişimi, oturum, klasör ve lisans kontrolü yapar; sorunlu satırın altına ne yapılacağını yazar.</div></li>
+                        <li><i class="fa-solid fa-life-ring"></i><div><b>Şifresiz destek paketi</b>Günlük ve ekran görüntülerini tek zip yapar; şifreler, anahtarlar ve izin dosyaları pakete girmez.</div></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="showcase" id="akrim-sc" style="--accent:#ff7a12">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">AKRİM SC — Sigorta Şirketi Cevabı İndirme Merkezi</span></div>
+                    <a href="assets/ekran_akrim_sc.webp" class="zoom" aria-label="AKRİM SC ekranını büyüt"><img src="assets/ekran_akrim_sc_kucuk.webp" alt="AKRİM SC ana ekranı: sigorta şirketi cevapları listesi" loading="lazy" width="960" height="467"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <div class="sc-head"><img src="assets/akrim_sc_ikon.png" alt=""><div><h3>AKRİM SC</h3><span>Sigorta Şirketi Cevabı İndirme Merkezi</span></div></div>
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-building-shield"></i><div><b>Sigorta cevabını yakalar</b>Şirket cevabı bildirimlerini maillerden tespit eder, tahkim sorgusu ve belge doğrulamasıyla indirir.</div></li>
+                        <li><i class="fa-solid fa-network-wired"></i><div><b>TahkimGate ile birlikte</b>TahkimGate'in açık tuttuğu büro oturumunu kullanır; ayrıca e-Devlet girişi ya da e-imza gerekmez.</div></li>
+                        <li><i class="fa-solid fa-camera"></i><div><b>Cevap yoksa kanıt</b>Cevap henüz yüklenmemişse sorgu sonucunun ekran görüntüsünü kaydeder.</div></li>
+                        <li><i class="fa-brands fa-telegram"></i><div><b>Gün sonu özeti</b>İndirilen cevap sayısı, karşılaşılan sorunlar ve 2Captcha bakiyesi gün sonunda Telegram'a gelir.</div></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="showcase reverse" id="akrim-evrak" style="--accent:#14b8a6">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">AKRİM EVRAK — Sigorta Evrakı İndirme Merkezi</span></div>
+                    <a href="assets/ekran_akrim_evrak.webp" class="zoom" aria-label="AKRİM EVRAK ekranını büyüt"><img src="assets/ekran_akrim_evrak_kucuk.webp" alt="AKRİM EVRAK ana ekranı: sigorta şirketinin yüklediği evrakların indirme listesi" loading="lazy" width="960" height="467"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <div class="sc-head"><img src="assets/akrim_evrak_ikon.png" alt=""><div><h3>AKRİM EVRAK</h3><span>Sigorta Evrakı İndirme Merkezi</span></div></div>
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-link"></i><div><b>Bağlantıdan doğrudan indirme</b>"Evrak Eklenmesi" mailindeki belge bağlantısını okur ve evrakı indirir; e-Devlet girişi, captcha ya da tarayıcı gerekmez.</div></li>
+                        <li><i class="fa-solid fa-user-slash"></i><div><b>Kendi yüklediğiniz evrakı atlar</b>Evrakı büronun kendisi yüklediyse indirmez; atlanacak yükleyenler ayarlardan değiştirilebilir.</div></li>
+                        <li><i class="fa-solid fa-folder-tree"></i><div><b>Okunur dosya adı, tek kopya</b>Başvuru sahibi, esas no ve belge adıyla gün klasörüne kaydeder. Belgenin kimliği adda tutulur; aynı evrak ikinci kez inmez.</div></li>
+                        <li><i class="fa-solid fa-file-circle-check"></i><div><b>Biçimi kendisi tanır</b>PDF, Word ve görüntü dosyalarını içeriğinden tanıyıp doğru uzantıyla kaydeder; belge yerine web sayfası gelirse kaydetmez, İnmeyenler listesine alır.</div></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="muhtar" class="prog-section alt">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="tg-head"><img src="assets/muhtar_ikon.png" alt="" width="64" height="64"><span class="sub-title" style="margin:0">MUHTAR</span></div>
+                <h2>Dekont Yüklenir, Hakem Haberdar Olur</h2>
+                <p>MUHTAR, bilirkişi listesindeki her dosyayı ödeme dekontuyla eşleştirir; dekontu SBM'ye yükler, THK-GL evrak numarasını kaydeder ve hakeme Gmail ile bildirir. SBM oturumunu büronun TahkimGate sunucusundan alır, e-Devlet'e kendisi girmez.</p>
+            </div>
+
+            <div class="showcase" style="--accent:#F07C1E">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">MUHTAR — Bilirkişi Ücreti Dekont Asistanı</span></div>
+                    <a href="assets/ekran_muhtar.webp" class="zoom" aria-label="MUHTAR ekranını büyüt"><img src="assets/ekran_muhtar_kucuk.webp" alt="MUHTAR ana ekranı: tarama adımları, kontrol uyarı filtreleri ve dosya listesi; Gönderildi, Gönderime Hazır, SBM Yüklenecek ve SBM Sonucu Belirsiz durumları" loading="lazy" width="960" height="600"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran. Sonucu belirsiz kalan satır kırmızı filtrede ayrıca gösterilir.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-list-check"></i><div><b>Tara, yükle, gönder</b>Bilirkişi listesi ve dekont klasörü seçilir; program satırları dekontlarla eşleştirir. SBM yüklemesi ve hakem maili iki ayrı adımdır, mailler yalnız Kontrollü Gönder ile çıkar.</div></li>
+                        <li><i class="fa-solid fa-building-columns"></i><div><b>İki büro oturumu</b>Dekont önce sıradaki büronun oturumuyla yüklenir; SBM vekil yetkisini reddederse diğer büronun oturumu denenir.</div></li>
+                        <li><i class="fa-solid fa-stamp"></i><div><b>Baro pulu kontrolü</b>SBM baro pulu uyarısı verirse dekont yüklenmez; Baro Pulu Sorgula ile pulun alınıp alınmadığı kontrol edilir, dosya ayrı filtrede bekler.</div></li>
+                        <li><i class="fa-solid fa-shield-halved"></i><div><b>Belirsizse başarılı sayılmaz</b>THK-GL numarası okunamayan yükleme "SBM Sonucu Belirsiz" olarak işaretlenir, ekran kaydı alınır ve iş sonunda uyarı çıkar. Kalıcı işlem defteri aynı dekontun ikinci kez gitmesini engeller.</div></li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="dekont-iade" class="prog-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="tg-head"><img src="assets/dekont_iade_ikon.png" alt="" width="64" height="64"><span class="sub-title" style="margin:0">DEKONT İADE</span></div>
+                <h2>Yersiz Yatan Ücret, Hazır Dilekçeyle Geri</h2>
+                <p>Dekont İade, fazla, mükerrer ya da yanlış dosyaya yatırılan bilirkişi ücretinin iadesi için dilekçeyi hazırlar, ekleriyle SBM'ye yükler ve iade e-postasını gönderir. SBM'ye büronun TahkimGate oturumuyla bağlanır.</p>
+            </div>
+
+            <div class="showcase" style="--accent:#0E9F9A">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">Dekont İade — Bilirkişi Ücreti İade Merkezi</span></div>
+                    <a href="assets/ekran_dekont_iade.webp" class="zoom" aria-label="Dekont İade ekranını büyüt"><img src="assets/ekran_dekont_iade_kucuk.webp" alt="Dekont İade ana ekranı: dilekçe giriş bilgileri, iade sebebi seçimi, TahkimGate oturum durumu ve yakalanan SBM uyarısı" loading="lazy" width="960" height="645"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-file-word"></i><div><b>Dilekçe şablondan</b>İade dilekçesi Word şablonundan üretilir; dekont ve vekaletname eklenerek tek PDF olur. Uzun metinler hücreye sığacak şekilde küçültülür, işaret kutuları kaymaz.</div></li>
+                        <li><i class="fa-solid fa-list-ul"></i><div><b>Hazır iade sebepleri</b>Dilekçedeki yedi kutunun yanında 31 hazır sebep aranarak seçilir; büro kendi sebeplerini listeye ekleyebilir.</div></li>
+                        <li><i class="fa-solid fa-building-columns"></i><div><b>Hesap bilgisi denetimi</b>IBAN kontrol hanesiyle doğrulanır, banka adı IBAN'dan önerilir. Bilgiler programa gömülü gelmez; ilk açılışta kullanıcı girer, eksik varken dilekçe oluşmaz.</div></li>
+                        <li><i class="fa-solid fa-network-wired"></i><div><b>TahkimGate ile yükleme</b>SBM'ye büronun ortak oturumuyla yüklenir; yetki reddinde diğer büro denenir. Aynı iade ikinci kez yüklenmek istenirse onay sorulur, THK-GL okunamazsa sonuç belirsiz sayılır.</div></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="maviposta" class="prog-section alt">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="tg-head"><img src="assets/maviposta_ikon.png" alt="" width="64" height="64"><span class="sub-title" style="margin:0">MAVİPOSTA</span></div>
+                <h2>Belge SBM'ye, Haber Hakeme</h2>
+                <p>MAVİPOSTA, Excel listesindeki dosyaları klasördeki PDF'lerle eşleştirir, belgeleri SBM'ye yükler, alınan evrak numarasıyla hakeme e-posta gönderir ve sonucu Excel'e işler. SBM'ye büroların TahkimGate oturumlarıyla bağlanır.</p>
+            </div>
+
+            <div class="showcase" style="--accent:#1D6FB8">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">MAVİPOSTA — SBM + Hakem Mail Merkezi</span></div>
+                    <a href="assets/ekran_maviposta.webp" class="zoom" aria-label="MAVİPOSTA ekranını büyüt"><img src="assets/ekran_maviposta_kucuk.webp" alt="MAVİPOSTA ana ekranı: büro oturum durumları, Excel ve PDF klasörü seçimi, dosya iş listesi ve canlı işlem günlüğü" loading="lazy" width="960" height="507"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-file-excel"></i><div><b>Excel'den SBM'ye ve hakeme</b>Listeyi tarar, her esas için PDF'leri bulur, SBM'ye Ek Belge olarak yükler, THK-GL evrak numarasıyla hakeme Gmail'den yazar ve durumu Excel'e geri yazar.</div></li>
+                        <li><i class="fa-solid fa-network-wired"></i><div><b>İki büro oturumu</b>Önce birinci büronun TahkimGate oturumu denenir; vekil o değilse ikinci büro kullanılır. Firma kimliği doğrulanmadan başka büronun hesabından belge gönderilmez.</div></li>
+                        <li><i class="fa-solid fa-stamp"></i><div><b>Baro pulu kontrolü</b>Baro pulu eksik dosyada belge yüklenmez, dosya uyarıyla bekleme listesine alınır. İkinci büroda pul eksikse yalnız hakem maili gönderilir.</div></li>
+                        <li><i class="fa-solid fa-shield-halved"></i><div><b>Tekrar göndermez</b>Her adım işlenmeden önce kayda geçer; kapanıp açıldığında kaldığı yerden devam eder. Sonuç okunamazsa belge yeniden yüklenmez, karar kullanıcıya bırakılır.</div></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="showcase reverse" style="--accent:#1D6FB8">
+                <figure class="shot">
+                    <div class="shot-bar"><span class="dot close"></span><span class="dot minimize"></span><span class="dot expand"></span><span class="shot-title">MAVİPOSTA — Baro Pulu / SBM Tamamlama</span></div>
+                    <a href="assets/ekran_maviposta_baro.webp" class="zoom" aria-label="Baro Pulu ekranını büyüt"><img src="assets/ekran_maviposta_baro_kucuk.webp" alt="Baro Pulu / SBM Tamamlama ekranı: pulu eksik, pulu doğrulanmış ve mail bekleyen dosyaların listesi" loading="lazy" width="960" height="507"></a>
+                    <figcaption>Örnek verilerle hazırlanmış ekran.</figcaption>
+                </figure>
+                <div class="showcase-text">
+                    <ul class="feat-list">
+                        <li><i class="fa-solid fa-hourglass-half"></i><div><b>Bekleyenler tek ekranda</b>Pulu eksik, pulu yatmış ama SBM'ye yüklenmemiş ve mail bekleyen dosyalar firma ve duruma göre süzülür.</div></li>
+                        <li><i class="fa-solid fa-circle-check"></i><div><b>Pul yatınca tek tuşla</b>Bekleyenleri Tamamla, ödemeyi SBM'den yeniden sorgular; pul doğrulanan dosyanın belgesini yükler, maili gönderir ve Excel'i günceller.</div></li>
+                        <li><i class="fa-solid fa-copy"></i><div><b>Esas numarası panoda</b>Listede esasa tıklayınca numara Windows panosuna kopyalanır; Win+V geçmişinde de görünür.</div></li>
+                        <li><i class="fa-solid fa-clock-rotate-left"></i><div><b>Canlı işlem günlüğü</b>Her SBM, Gmail ve Excel adımı saatle günlüğe düşer; aktif dosyanın kaydı tek tıkla kopyalanır.</div></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" hidden><img alt=""><button type="button" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button></div>
+
+    <section id="workflow" class="workflow-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-title">ÇALIŞMA PRENSİBİMİZ</span>
+                <h2>Fikirden Canlıya Giden 4 Adım</h2>
+            </div>
+            <div class="grid-4">
+                <div class="step-card"><div class="step-num">01</div><h4>Analiz ve Planlama</h4><p>Büronun mevcut iş akışını adım adım inceler, otomasyona uygun noktaları belirleriz.</p></div>
+                <div class="step-card"><div class="step-num">02</div><h4>Tasarım ve Mimari</h4><p>Ekranları, kontrol noktalarını ve hangi durumda programın duracağını birlikte netleştiririz.</p></div>
+                <div class="step-card"><div class="step-num">03</div><h4>Geliştirme ve Deneme</h4><p>Programı gerçek dosyalarla kontrollü biçimde çalıştırır, sonuçları birlikte doğrularız.</p></div>
+                <div class="step-card"><div class="step-num">04</div><h4>Kurulum ve Destek</h4><p>Ekip bilgisayarlarına kurulumu yapar, sistem değişikliklerinde güncelleme ve destek sağlarız.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-box grid-2">
+                <div class="contact-text">
+                    <span class="sub-title light">BİZE ULAŞIN</span>
+                    <h2>Projenizi Birlikte Hayata Geçirelim</h2>
+                    <p>Programlardan biri için demo almak ya da kendi iş akışınıza özel bir otomasyon konuşmak için formu doldurun, en kısa sürede dönüş yapalım.</p>
+                    <div class="contact-details">
+                        <div class="c-info-item"><i class="fa-solid fa-globe"></i><div><strong>Web Adresi</strong><span>codingrun.com.tr</span></div></div>
+                        <div class="c-info-item"><i class="fa-solid fa-envelope"></i><div><strong>E-Posta</strong><span>info@codingrun.com.tr</span></div></div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <div id="formSuccess" class="form-alert success-alert" hidden><i class="fa-solid fa-circle-check"></i> Teşekkürler, mesajınız iletildi.</div>
+                    <div id="formError" class="form-alert error-alert" hidden><i class="fa-solid fa-circle-exclamation"></i> Mesaj gönderilemedi. Lütfen tekrar deneyin ya da info@codingrun.com.tr adresine yazın.</div>
+                    <form id="codingrun-form" class="main-form" data-formspree="https://formspree.io/f/mjgnzbpp">
+                        <div class="form-group">
+                            <label for="name">Adınız Soyadınız *</label>
+                            <input type="text" id="name" name="name" required placeholder="Ahmet Yılmaz">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Posta Adresiniz *</label>
+                            <input type="email" id="email" name="email" required placeholder="ahmet@sirketiniz.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Konu</label>
+                            <select id="subject" name="subject">
+                                <option value="Program Demo">Program Demo Talebi</option>
+                                <option value="Otomasyon">Özel Süreç Otomasyonu</option>
+                                <option value="Ozel Yazilim">Özel Yazılım Geliştirme</option>
+                                <option value="Web Mobil">Web / Mobil Uygulama</option>
+                                <option value="Diger">Diğer</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mesajınız *</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Hangi programla ilgilendiğinizi veya ihtiyacınızı kısaca yazın..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" id="submitBtn">Mesajı Gönder <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <a href="#hero" class="logo" aria-label="CodingRun ana sayfa"><picture><source srcset="assets/brand/cr_icon_dark.png" media="(prefers-color-scheme: dark)"><img src="assets/brand/cr_icon_light.png" alt="" class="logo-img" width="77" height="34"></picture><span class="wordmark">Coding<b>Run</b></span></a>
+                    <p>Tekrarlayan işi koda, kontrolü size bırakıyoruz.</p>
+                </div>
+                <div class="footer-right">
+                    <p>&copy; 2026 CodingRun. Tüm Hakları Saklıdır.</p>
+                    <a href="https://codingrun.com.tr" class="domain-badge">codingrun.com.tr</a>
+                </div>
+            </div>
+            <p class="disclaimer">KATİP, AKRİM, AKRİM SC, AKRİM KEP, AKRİM EVRAK, DAYI, MUHTAR, MAVİPOSTA, TahkimGate, İmzaGate, UploadHub Tahkim Harç, Dekont İade, MAZERET ve SMM Yönlendirici CodingRun tarafından geliştirilen bağımsız yazılımlardır.</p>
+        </div>
+    </footer>
+<!--BODY-END-->
+    <script src="script.js"></script>
+</body>
+</html>
