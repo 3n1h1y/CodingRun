@@ -1,0 +1,23 @@
+{
+ "payload": {
+  "type": "releases",
+  "product": "IMZAGATE",
+  "seq": 1796199783,
+  "issuedAt": 1796199783,
+  "items": [
+   {
+    "id": "IMZAGATE",
+    "name": "İmzaGate SERVER",
+    "version": "1.7.8",
+    "date": "2026-12-02",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.7.8/IMZAGATE_V1.7.8.zip",
+    "size": 63251152,
+    "sha256": "2e81b02b4aebe1fc842770d49ca18501f79c5ac2dff0000dc48734a300892849",
+    "notes": [
+     "ImzaGate.Server_V1.7.8"
+    ]
+   }
+  ]
+ },
+ "signature": "two0rxIuXdbLrqHjn3Dkkuz1m-Cu05PNLJXr_osrjGf1rw_dGrp7R4yXUDASGTrKvzmOeVhyPriBZd7ius8lBw"
+}
