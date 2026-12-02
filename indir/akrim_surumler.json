@@ -1,0 +1,21 @@
+{
+ "payload": {
+  "type": "releases",
+  "product": "AKRIM",
+  "seq": 1796197230,
+  "issuedAt": 1796197230,
+  "items": [
+   {
+    "id": "AKRIM",
+    "name": "AKRİM",
+    "version": "8.0.4",
+    "date": "2026-12-02",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim-v8.0.4/AKRIM_V8.0.4.zip",
+    "size": 598986470,
+    "sha256": "403d7dc0320e46daf2a6c3ab0d1e9ac7f1abf19fb9e225f9ff2ff00dff9af71b",
+    "notes": []
+   }
+  ]
+ },
+ "signature": "u9H/TkRPWbR86mtCTEvnVaR02592YKhv6mgvXJrH1mfasnJ3FwpiRyXdmgDGu/pYw2EMtBksPaZHHT+LZ/e3AA=="
+}
