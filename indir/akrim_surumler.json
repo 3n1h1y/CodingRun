@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1796197686,
-  "issuedAt": 1796197686,
+  "seq": 1796198573,
+  "issuedAt": 1796198573,
   "items": [
    {
     "id": "AKRIM",
@@ -26,8 +26,20 @@
     "notes": [
      "Akrim_SC_V5.0.4"
     ]
+   },
+   {
+    "id": "AKRIM_KEP",
+    "name": "AKRİM KEP",
+    "version": "3.0.4",
+    "date": "2026-12-02",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_kep-v3.0.4/AKRIM_KEP_V3.0.4.zip",
+    "size": 601681586,
+    "sha256": "9e4003b1b055a725752ac6b77797cad762dbf910cd2ad091e1377389842d0ac6",
+    "notes": [
+     "AKRIM_KEP_V3.0.4"
+    ]
    }
   ]
  },
- "signature": "R0dd9AjlJ9HuNvCbWi87NCW9Zd0HVP3YeLvHKEmfJ/7WsAjYzmftaedvPVDdt+FhmYbTsbkJrl/+YISdIN3ABw=="
+ "signature": "rL8Ph0BT7Oa/M/NCY9s8gNnGVAlgKKrHgwW4pQnOapAfc66Jr7oQO46ICuRfalxawu2ZcFUq1FHKwXfnvsBiAw=="
 }
