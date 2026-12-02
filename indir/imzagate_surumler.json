@@ -2,22 +2,24 @@
  "payload": {
   "type": "releases",
   "product": "IMZAGATE",
-  "seq": 1796199783,
-  "issuedAt": 1796199783,
+  "seq": 1796205678,
+  "issuedAt": 1796205678,
   "items": [
    {
     "id": "IMZAGATE",
     "name": "İmzaGate SERVER",
-    "version": "1.7.8",
+    "version": "1.7.9",
     "date": "2026-12-02",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.7.8/IMZAGATE_V1.7.8.zip",
-    "size": 63251152,
-    "sha256": "2e81b02b4aebe1fc842770d49ca18501f79c5ac2dff0000dc48734a300892849",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.7.9/IMZAGATE_V1.7.9.zip",
+    "size": 63255785,
+    "sha256": "7c1181f58f4573c3954c204525f19a1f0be3c3898ba4dd228a70d4cec08ea756",
     "notes": [
-     "ImzaGate.Server_V1.7.8"
+     "Diğer bilgisayarlardan bağlantı sorunu düzeltildi",
+     "Güvenli değil uyarısı için sertifika kurulumu kolaylaştı",
+     "Ağ ve Bağlantı'da bağlantı durumu görünür"
     ]
    }
   ]
  },
- "signature": "two0rxIuXdbLrqHjn3Dkkuz1m-Cu05PNLJXr_osrjGf1rw_dGrp7R4yXUDASGTrKvzmOeVhyPriBZd7ius8lBw"
+ "signature": "Qe7Tj9WdejT8vfLDNLI_E-05SJq7Tmdbe4awlqu_ktDmrA9n_PoNKt7lwnOxDWHsP_NDmwQNZIfTDp8mPU86BA"
 }
