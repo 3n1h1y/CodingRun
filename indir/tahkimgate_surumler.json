@@ -1,0 +1,21 @@
+{
+ "payload": {
+  "type": "releases",
+  "product": "TAHKIMGATE",
+  "seq": 1796195714,
+  "issuedAt": 1796195714,
+  "items": [
+   {
+    "id": "TAHKIMGATE",
+    "name": "TahkimGate SERVER",
+    "version": "19.0.8",
+    "date": "2026-12-02",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.0.8/TAHKIMGATE_V19.0.8.exe",
+    "size": 223532704,
+    "sha256": "31866df64213026b1a30ca28a00d3bde620e139de98c8db3ea7a4b878fa50c62",
+    "notes": []
+   }
+  ]
+ },
+ "signature": "Sv-bq4Xh4XoGjXrKYA9cLxP7UsZ336hkHthqWmv62d3T9Ui8PKI3QBinxMCsnqasTFvSBZ20BoigITEaNTVH_qoobWFcGXylWcevyjrzjUns_f1uSlsbwSXnHY5y_awzFbIoVewmM1B2xzd4McQZ9KKk5iqauS-rZoT0xWUWdqvQeBBbb_yKZDd7tsMLhSzzlVeB47FGv-2-xMXKOV77_E_Pbsww2QMFv4Zp2HUpfcpbInsXe9VyuZr-pG7udQdQik0GEoNlOBLRSAqKoo-6UCuFX4ZdlRQFxneFr93TmvCec6O5D5AZWd5CqWorOgPkDxlOjR2hKX3laOiwTUY0-Q"
+}
