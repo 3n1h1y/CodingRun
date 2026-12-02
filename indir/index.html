@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>İndirme Merkezi · CodingRun</title>
+    <meta name="description" content="CodingRun programlarının son sürümleri. Lisansınız bilgisayarınıza bağlıdır; yeni sürümü kurduğunuzda yeniden etkinleştirme gerekmez.">
+    <meta name="theme-color" content="#0A1F3D">
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="indir.css">
+</head>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="../" class="logo" aria-label="CodingRun ana sayfa"><picture><source srcset="../assets/brand/cr_icon_dark.png" media="(prefers-color-scheme: dark)"><img src="../assets/brand/cr_icon_light.png" alt="" class="logo-img" width="77" height="34"></picture><span class="wordmark">Coding<b>Run</b></span></a>
+            <nav class="nav-links" id="navLinks">
+                <a href="../" class="nav-item">Ana Sayfa</a>
+                <a href="../#projects" class="nav-item">Programlar</a>
+                <a href="../#tahkimgate" class="nav-item">TahkimGate</a>
+                <a href="../#imzagate" class="nav-item">İmzaGate</a>
+                <a href="../#akrim" class="nav-item">AKRİM Ailesi</a>
+                <a href="./" class="nav-item active" aria-current="page">İndir</a>
+                <a href="../#contact" class="btn btn-primary btn-nav">İletişime Geç <i class="fa-solid fa-arrow-right-long"></i></a>
+            </nav>
+            <button class="mobile-toggle" id="menuToggle" aria-label="Menü" aria-expanded="false"><i class="fa-solid fa-bars-staggered"></i></button>
+        </div>
+    </header>
+
+    <main class="dl-page">
+        <section class="dl-hero">
+            <div class="container dl-hero-in">
+                <div>
+                    <h1>İndirme Merkezi</h1>
+                    <p class="dl-lead">Lisanslı programlarınızın son sürümleri burada. Lisansınız bilgisayarınıza bağlıdır; yeni sürümü kurduğunuzda yeniden etkinleştirmeniz gerekmez.</p>
+                </div>
+                <div class="dl-pulse" id="dlPulse" aria-live="polite">
+                    <span class="dl-pulse-dot"></span>
+                    <span id="dlPulseText">Sürüm listesi yükleniyor…</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="container dl-groups" id="dlGroups">
+            <div class="dl-group" data-family="tg ig">
+                <header class="dl-group-head">
+                    <h2>Ekip altyapısı</h2>
+                    <p>Ofisteki sunucu bilgisayara kurulur. Ekip tarayıcıdan bağlanır, kullanıcı bilgisayarlarına kurulum gerekmez.</p>
+                </header>
+                <ol class="dl-list" data-list="tg ig"></ol>
+            </div>
+            <div class="dl-group" data-family="akrim">
+                <header class="dl-group-head">
+                    <h2>AKRİM Ailesi</h2>
+                    <p>Belgeleri indiren bilgisayara kurulur. Her program kendi lisansıyla çalışır.</p>
+                </header>
+                <ol class="dl-list" data-list="akrim"></ol>
+            </div>
+        </section>
+
+        <section class="container dl-notes" aria-labelledby="notesTitle">
+            <h2 id="notesTitle">Kurmadan önce</h2>
+            <div class="dl-notes-grid">
+                <div class="dl-note">
+                    <i class="fa-solid fa-key" aria-hidden="true"></i>
+                    <h3>Lisansınız korunur</h3>
+                    <p>Programı kapatın, zip'i eski klasörün üzerine açın ve yeniden başlatın. Ayarlarınız ve lisansınız yerinde kalır.</p>
+                </div>
+                <div class="dl-note">
+                    <i class="fa-brands fa-windows" aria-hidden="true"></i>
+                    <h3>Windows uyarısı çıkarsa</h3>
+                    <p>"Windows bilgisayarınızı korudu" penceresinde <b>Ek bilgi</b>'ye, sonra <b>Yine de çalıştır</b>'a basın. Bu uyarı yeni indirilen her programda bir kez görünür.</p>
+                </div>
+                <div class="dl-note">
+                    <i class="fa-solid fa-fingerprint" aria-hidden="true"></i>
+                    <h3>Dosyayı doğrulamak isterseniz</h3>
+                    <p>Her sürümün parmak izi (SHA-256) "Bu sürümde" bölümünde yazar. Programlar yeni sürümü yalnızca CodingRun imzalı listeden öğrenir.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <a href="../" class="logo" aria-label="CodingRun ana sayfa"><picture><source srcset="../assets/brand/cr_icon_dark.png" media="(prefers-color-scheme: dark)"><img src="../assets/brand/cr_icon_light.png" alt="" class="logo-img" width="77" height="34"></picture><span class="wordmark">Coding<b>Run</b></span></a>
+                    <p>Tekrarlayan işi koda, kontrolü size bırakıyoruz.</p>
+                </div>
+                <div class="footer-right">
+                    <p>&copy; 2026 CodingRun. Tüm Hakları Saklıdır.</p>
+                    <a href="https://codingrun.com.tr" class="domain-badge">codingrun.com.tr</a>
+                </div>
+            </div>
+            <p class="disclaimer">Programlar lisanslı kullanım içindir; lisans olmadan çalışmaz. TahkimGate, İmzaGate, AKRİM, AKRİM SC, AKRİM KEP ve AKRİM EVRAK CodingRun tarafından geliştirilen bağımsız yazılımlardır.</p>
+        </div>
+    </footer>
+
+    <template id="rowTpl">
+        <li class="dl-row">
+            <img class="dl-ic" alt="" width="52" height="52">
+            <div class="dl-main">
+                <h3 class="dl-name"></h3>
+                <p class="dl-sub"></p>
+            </div>
+            <div class="dl-ver">
+                <b></b>
+                <span></span>
+            </div>
+            <a class="btn btn-primary dl-btn" rel="noopener"><i class="fa-solid fa-download" aria-hidden="true"></i><span>İndir</span><small></small></a>
+            <details class="dl-more">
+                <summary>Bu sürümde</summary>
+                <ul class="dl-notes-list"></ul>
+                <div class="dl-hash"><span>SHA-256</span><code></code><button type="button" class="dl-copy" aria-label="Parmak izini kopyala"><i class="fa-regular fa-copy"></i></button></div>
+            </details>
+        </li>
+    </template>
+
+    <script src="../script.js"></script>
+    <script src="indir.js"></script>
+</body>
+</html>

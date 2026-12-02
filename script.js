@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const ok = document.getElementById('formSuccess');
     const err = document.getElementById('formError');
     const btn = document.getElementById('submitBtn');
-    form.addEventListener('submit', async (e) => {
+    if (form) form.addEventListener('submit', async (e) => {
         e.preventDefault();
         ok.hidden = true; err.hidden = true;
         btn.disabled = true;
