@@ -34,9 +34,48 @@
             .map(x => ({ ...x, ...(META[x.id] || { icon: '../favicon.ico', sub: '' }), family: fam }));
     }
 
+    // CodingRun katalog v1: bağımsız yayınlar; eski imzalı listeler değişmez.
+    const RESERVED = new Set(Object.keys(META));
+    const CATALOG = 'codingrun_katalog.json';
+    const repoAsset = /^https:\/\/github\.com\/3n1h1y\/CodingRun\/releases\/download\/cr-publish-[a-z0-9-]+\/[a-zA-Z0-9._-]+\.(zip|exe)$/i;
+    async function loadCatalog() {
+        const r = await fetch(CATALOG + '?t=' + Date.now(), { cache: 'no-store' });
+        if (r.status === 404) return [];
+        if (!r.ok) throw new Error('catalog');
+        const p = await r.json();
+        if (p.schema !== 1 || !Array.isArray(p.items)) throw new Error('catalog schema');
+        const seen = new Set();
+        return p.items.filter(x => {
+            if (!x || typeof x.id !== 'string' || !/^[A-Z][A-Z0-9_]{1,39}$/.test(x.id) || RESERVED.has(x.id) || seen.has(x.id) ||
+                typeof x.name !== 'string' || !x.name.trim() || typeof x.category !== 'string' || !x.category.trim() ||
+                typeof x.version !== 'string' || !/^\d+\.\d+\.\d+(?:\.\d+)?$/.test(x.version) ||
+                !repoAsset.test(String(x.url || '')) || !/^[a-f0-9]{64}$/.test(String(x.sha256 || '')) ||
+                !Number.isSafeInteger(x.size) || x.size <= 0 || !/^\d{4}-\d{2}-\d{2}$/.test(String(x.date || '')) ||
+                !Array.isArray(x.notes) || !x.notes.every(n => typeof n === 'string')) return false;
+            seen.add(x.id); return true;
+        }).map(x => ({...x, family: 'catalog', icon: typeof x.icon === 'string' && /^[a-z0-9_]+_ikon\.png$/.test(x.icon) ? x.icon : '../favicon.ico',
+            customIcon: typeof x.icon_data === 'string' && x.icon_data.length <= 90000 && /^data:image\/png;base64,[A-Za-z0-9+/=]+$/.test(x.icon_data) ? x.icon_data : ''}));
+    }
+    function renderCatalog(items, legacy) {
+        const ids = new Set(legacy.map(x => String(x.id).toLowerCase()));
+        const groups = new Map();
+        const accepted = items.filter(x => !ids.has(x.id.toLowerCase()));
+        accepted.forEach(x => { if (!groups.has(x.category)) groups.set(x.category, []); groups.get(x.category).push(x); });
+        const root = document.getElementById('dlGroups');
+        groups.forEach((entries, name) => {
+            const group = document.createElement('div'); group.className = 'dl-group';
+            const head = document.createElement('header'); head.className = 'dl-group-head';
+            const h = document.createElement('h2'); h.textContent = name; head.append(h);
+            const ol = document.createElement('ol'); ol.className = 'dl-list'; ol.append(...entries.map(row));
+            group.append(head, ol); root.append(group);
+        });
+        return accepted;
+    }
     function row(p) {
         const li = tpl.content.firstElementChild.cloneNode(true);
-        li.querySelector('.dl-ic').src = p.icon.startsWith('..') ? p.icon : '../assets/' + p.icon;
+        const img = li.querySelector('.dl-ic');
+        img.src = p.customIcon || (p.icon.startsWith('..') ? p.icon : '../assets/' + p.icon);
+        img.addEventListener('error', () => { img.src = '../favicon.ico'; }, { once: true });
         li.querySelector('.dl-name').textContent = p.name;
         li.querySelector('.dl-sub').textContent = p.sub || '';
         li.querySelector('.dl-ver b').textContent = 'Sürüm ' + p.version;
@@ -58,18 +97,23 @@
         return li;
     }
 
-    Promise.allSettled(Object.keys(FAMILIES).map(load)).then(res => {
+    const catalogResult = loadCatalog().then(items => ({items}), () => ({items: [], failed: true}));
+    Promise.allSettled(Object.keys(FAMILIES).map(load)).then(async res => {
         const all = res.flatMap(r => r.status === 'fulfilled' ? r.value : []);
         document.querySelectorAll('.dl-list').forEach(ol => {
             const fams = ol.dataset.list.split(' ');
             const items = all.filter(p => fams.includes(p.family));
             ol.replaceChildren(...(items.length ? items.map(row) : [Object.assign(document.createElement('li'), { className: 'dl-empty', textContent: 'Bu grupta şu an indirilebilir sürüm yok.' })]));
         });
-        const failed = res.some(r => r.status === 'rejected');
-        const last = all.map(p => p.date).sort().pop();
-        pulse.classList.toggle('ok', !failed && all.length > 0);
-        pulse.classList.toggle('err', failed && !all.length);
-        pulseText.textContent = all.length ? (all.length + ' program · son güncelleme ' + fmtDate(last))
+        const legacyFailed = res.some(r => r.status === 'rejected');
+        const catalog = await catalogResult;
+        const extra = renderCatalog(catalog.items, all);
+        const combined = all.concat(extra);
+        const failed = legacyFailed || catalog.failed;
+        const last = combined.map(p => p.date).sort().pop();
+        pulse.classList.toggle('ok', !failed && combined.length > 0);
+        pulse.classList.toggle('err', failed && !combined.length);
+        pulseText.textContent = combined.length ? (combined.length + ' program · son güncelleme ' + fmtDate(last) + (failed ? ' · bazı listeler alınamadı' : ''))
             : (failed ? 'Sürüm listesi şu an alınamadı. Birazdan yeniden deneyin.' : 'Henüz yayınlanmış sürüm yok.');
         if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView({ block: 'center' }); }
     });
