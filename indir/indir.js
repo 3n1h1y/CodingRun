@@ -94,6 +94,8 @@
         const anchor = String(p.id).toLowerCase();
         if (location.hash === '#' + anchor) { li.querySelector('.dl-more').open = true; li.classList.add('dl-target'); }
         li.id = anchor;
+        li.dataset.crProductId=String(p.id);
+        li.dataset.crVersion=String(p.version);
         return li;
     }
 
