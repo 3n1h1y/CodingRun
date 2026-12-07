@@ -2,25 +2,22 @@
  "payload": {
   "type": "releases",
   "product": "IMZAGATE",
-  "seq": 1796625567,
-  "issuedAt": 1796625567,
+  "seq": 1796654137,
+  "issuedAt": 1796654137,
   "items": [
    {
     "id": "IMZAGATE",
     "name": "İmzaGate SERVER",
-    "version": "1.8.0",
+    "version": "1.8.4",
     "date": "2026-12-07",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.8.0/IMZAGATE_V1.8.0.zip",
-    "size": 63263736,
-    "sha256": "2f7adcda1d1a30942813588ac891eabd471e7c998117e23a4abcbe9c4e65844b",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.8.4/IMZAGATE_V1.8.4.zip",
+    "size": 63310240,
+    "sha256": "12122a39115240240b1542906fec38598ddc303cf6a8f6dfed45dbc43659685e",
     "notes": [
-     "Toplu imza: tek seferde en fazla 10 UDF; avukat tek pencereden tümünü onaylar.",
-     "Başkasının imzaladığı evraka ikinci imza eklenebilir; önceki imza korunur.",
-     "UYAP oturumu SERVER'da açık görünüp kullanıcıda açılmadığında uyarı ve bildirim.",
-     "Zip'ten açarken çıkan Python.Runtime hatası giderildi."
+     "Ofis Masası: Dosya Defteri (not, yapılacak, süre hatırlatması), İşlemlerim, Excel'e aktarma. UYAP kesinti ekranı, Barokart bakiyesi, sabah özeti, yedekten geri yükleme."
     ]
    }
   ]
  },
- "signature": "WlWqMtMi6qiXRzkEghSmMnNTwSXCklEuW1Dz0cBggFrDYV2_N50HT7-cHSeP5spK2hnjVmADqyD7oC7-1Hm3BQ"
+ "signature": "vBFZVUHXH9H2OYF8lMUhzQev6R6G8joFnrxUrURHYBw6EqCy9ycLW6L9HIW5qbevH7hxZrbduDJZdCHkpNz8Cg"
 }
