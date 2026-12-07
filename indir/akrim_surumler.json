@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1796625472,
-  "issuedAt": 1796625472,
+  "seq": 1796626429,
+  "issuedAt": 1796626429,
   "items": [
    {
     "id": "AKRIM",
@@ -34,13 +34,14 @@
    {
     "id": "AKRIM_KEP",
     "name": "AKRİM KEP",
-    "version": "3.0.4",
-    "date": "2026-12-02",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_kep-v3.0.4/AKRIM_KEP_V3.0.4.zip",
-    "size": 601681586,
-    "sha256": "9e4003b1b055a725752ac6b77797cad762dbf910cd2ad091e1377389842d0ac6",
+    "version": "3.0.5",
+    "date": "2026-12-07",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_kep-v3.0.5/AKRIM_KEP_V3.0.5.zip",
+    "size": 601698326,
+    "sha256": "2856006db8709f1fd7ad962e15008b0dd1a6de8a1533131fc170c3658a3bc31e",
     "notes": [
-     "AKRIM_KEP_V3.0.4"
+     "Uyuşmazlık çıkan PDF artık gün klasörüne de iner; adında maildeki ve PDF'teki esas yazar.",
+     "Zip'ten açarken çıkan Python.Runtime hatası giderildi."
     ]
    },
    {
@@ -57,5 +58,5 @@
    }
   ]
  },
- "signature": "zkHHFriMhczV8N0D63+Uocv3IJ4U4d+lZvcBsb3CnwBJTuOTsRFKTiPFkS1kroWn3L4kNPu/d7kUqfKjYX/ICA=="
+ "signature": "HV6BRiW4Ne2lCTDJIidc0Wnxg27qgfLcn8nVfw3MjC6t3tC2fuPmsFXd+f5kk48Hneig2yMSBJeBTTMCVhyNDA=="
 }
