@@ -2,23 +2,22 @@
  "payload": {
   "type": "releases",
   "product": "TAHKIMGATE",
-  "seq": 1796628037,
-  "issuedAt": 1796628037,
+  "seq": 1796652093,
+  "issuedAt": 1796652093,
   "items": [
    {
     "id": "TAHKIMGATE",
     "name": "TahkimGate SERVER",
-    "version": "19.1.1",
+    "version": "19.1.3",
     "date": "2026-12-07",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.1.1/TAHKIMGATE_V19.1.1.exe",
-    "size": 223562600,
-    "sha256": "9d30ec4ec0c6e29a390a3fbc9ddf6c09bad9732fd49495e9bce97cd6a97adae2",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.1.3/TAHKIMGATE_V19.1.3.exe",
+    "size": 223579465,
+    "sha256": "7e21f8284347a02c9a269c19f70ecf0d6e722c8f9a2c1b3437b0ee765a0b8d11",
     "notes": [
-     "Hazırla-Gönder: SBM bağlantıyı kestiğinde iş başa dönmeden kaldığı adımdan devam eder; istekler daha aralıklı gönderilir.",
-     "Türkçe harfli PDF adlarında indirme hatası giderildi."
+     "Ayarlar › Bakım'dan yedekten geri yükleme. Karşı taraf plakası başvuranınkiyle aynıysa uyarı. Bildirimlerde esas numarası isteğe bağlı."
     ]
    }
   ]
  },
- "signature": "hJsThEjxRsGScPKdbqHFbc-N-T200mI1W6AE513upoD4WkO7SKR1MpEQi9GCzIVQH1ErIgGo3a7dr0E2xO6abvN6VxAxbjn6WGwVtuLGmwYgCY-UUXKUTKdFKo-AZGKBGyMohLiWQdPXv8WYiL_m9Txz3RFWN5tZDuV6IRhs66uWohsdvkFgMDrRq10vX1DbuLMk7aDdfNX74GVL604f_fwtP3PQsbSwsMKHKxF82EVNJW0OZFSPFJV9k2PYxT-lU-cNXdZegguvDOU09bXasC1v9hDJrQRdoIPoJb_L6sno443OTqalkpHM8uYzG_1OqlkyWDPzppfPfiSMgUWW9w"
+ "signature": "P7JaCTQqI7doSAi0rO3_H-Uo1dqVq5gfcefVF10ao1R5UrPWwb8qM9yMbnU5YabrdLqLh6Nmip7HlARiPDmcBd_wLhG3X4YS6bI7_b5cbuiPy2l8UEeRpaUmq2Q-JO3tO8ZRSw6_E8SFc_GrwNlyzsAN8Lh13w6vyGgsvCmI1I56yly1H0oviJ7_6jKGl6wAulhO1zHuBwRutYl7XI5oCK4idL1H2aCCBKP2ubyZKmnbYLGOEiY9g3U2b_81mXLiuyfVprEIAF_HBJ7q5h6dfXybf7hKoAtpzhaKQ0ebYfa8mvd9oqZmgUGvLcXUR55UaSpxmeoKNLEd359U54GwBQ"
 }
