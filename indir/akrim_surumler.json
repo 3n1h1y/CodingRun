@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1796627423,
-  "issuedAt": 1796627423,
+  "seq": 1796631830,
+  "issuedAt": 1796631830,
   "items": [
    {
     "id": "AKRIM",
@@ -34,14 +34,13 @@
    {
     "id": "AKRIM_KEP",
     "name": "AKRİM KEP",
-    "version": "3.0.5",
+    "version": "3.0.6",
     "date": "2026-12-07",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_kep-v3.0.5/AKRIM_KEP_V3.0.5.zip",
-    "size": 601698326,
-    "sha256": "2856006db8709f1fd7ad962e15008b0dd1a6de8a1533131fc170c3658a3bc31e",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_kep-v3.0.6/AKRIM_KEP_V3.0.6.zip",
+    "size": 601713897,
+    "sha256": "7c942c2d34bbd0c0b107c1bbf0714517244cba53b5281921530ba639ebe041c8",
     "notes": [
-     "Uyuşmazlık çıkan PDF artık gün klasörüne de iner; adında maildeki ve PDF'teki esas yazar.",
-     "Zip'ten açarken çıkan Python.Runtime hatası giderildi."
+     "PTT KEP desteği: e-Devlet T.C. ve şifresiyle otomatik giriş, karar iletileri PTT KEP gelen kutusundan okunur; e-imza kartı gerekmez."
     ]
    },
    {
@@ -58,5 +57,5 @@
    }
   ]
  },
- "signature": "3QQYRFHVTVyIPbg0/CfslEyDCGjDb/2tyw+a8fa3PtGHb1H0vzRu/1AMqF9UtBYU7EVbdX8xfGEbaWCsoH0oCg=="
+ "signature": "7+5ekV+Q3rp90Vg39wB97yk3XY3y2b6gUc/7DFecIVBH2heNRDOpgfr4VA6IcB9/mNQJDyFzKIeNsZhTKufyCA=="
 }
