@@ -2,20 +2,26 @@
  "payload": {
   "type": "releases",
   "product": "TAHKIMGATE",
-  "seq": 1796195714,
-  "issuedAt": 1796195714,
+  "seq": 1796625309,
+  "issuedAt": 1796625309,
   "items": [
    {
     "id": "TAHKIMGATE",
     "name": "TahkimGate SERVER",
-    "version": "19.0.8",
-    "date": "2026-12-02",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.0.8/TAHKIMGATE_V19.0.8.exe",
-    "size": 223532704,
-    "sha256": "31866df64213026b1a30ca28a00d3bde620e139de98c8db3ea7a4b878fa50c62",
-    "notes": []
+    "version": "19.1.0",
+    "date": "2026-12-07",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.1.0/TAHKIMGATE_V19.1.0.exe",
+    "size": 223560939,
+    "sha256": "7f576ee7382c525f4392c5d0920af09d530361eeeb86b9fa58fa652af2f129c4",
+    "notes": [
+     "e-Devlet e-imza girişi PIN'e kadar otomatik: işlem kodu E-İmza Uygulaması'na yazılır, DEVAM ve e-Devlet \"Onayla\" adımları geçilir; siz yalnız PIN girip İMZALA'ya basarsınız.",
+     "Giriş tamamlanınca SBM penceresi kendiliğinden arka plana alınır.",
+     "Her gönderen e-posta hesabına birden fazla şablon; Islah ve İtiraz'da gönderirken şablon seçimi.",
+     "İtiraz için \"Hakeme gönder\" e-postası.",
+     "Kayıt klasörü dolunca açık uyarı; yanlış \"lisans iptal listesine ulaşılamadı\" kaydı kaldırıldı."
+    ]
    }
   ]
  },
- "signature": "Sv-bq4Xh4XoGjXrKYA9cLxP7UsZ336hkHthqWmv62d3T9Ui8PKI3QBinxMCsnqasTFvSBZ20BoigITEaNTVH_qoobWFcGXylWcevyjrzjUns_f1uSlsbwSXnHY5y_awzFbIoVewmM1B2xzd4McQZ9KKk5iqauS-rZoT0xWUWdqvQeBBbb_yKZDd7tsMLhSzzlVeB47FGv-2-xMXKOV77_E_Pbsww2QMFv4Zp2HUpfcpbInsXe9VyuZr-pG7udQdQik0GEoNlOBLRSAqKoo-6UCuFX4ZdlRQFxneFr93TmvCec6O5D5AZWd5CqWorOgPkDxlOjR2hKX3laOiwTUY0-Q"
+ "signature": "WnjSBfRi0XISR2jUAjo7JSTPKfDeHoThlSz7JR7u6I5OZDzDcYMjLrDPVPrbQatKX5Cz4260v6zwdX3SnNRJVTb6hZ3iUftuC8TqCqrA1_PtLumrhnFvZnGaUT1RiqKBdZ0hRYHLWlAowc4QSGZ-jF35UL1lgqSxGEM6AvfbFfxz3XdgabUTNqF3mC2f_Pq6Kn97reLZeSu7F2wry_fsnCtP08tyluxTLbH1JvreDLQaJwwo-J8F_44rRc-ROVRBWCOhjvwoeF8M_C7qJrqXwQd2hIaGUqSdAI9Lyxdg5tdt2qiekptCoYhbPxFWp09GI3Ao38HivyfNcAYRtxQUcg"
 }
