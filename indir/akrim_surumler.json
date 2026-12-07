@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1796643302,
-  "issuedAt": 1796643302,
+  "seq": 1796643544,
+  "issuedAt": 1796643544,
   "items": [
    {
     "id": "AKRIM",
@@ -42,8 +42,20 @@
     "notes": [
      "PTT KEP girişinin her adımı günlüğe yazılır; takılan adım bildirilir ve giriş kendini toparlar. İşlenmiş iletiler yeniden açılmaz."
     ]
+   },
+   {
+    "id": "AKRIM_EVRAK",
+    "name": "AKRİM EVRAK",
+    "version": "2.0.5",
+    "date": "2026-12-07",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_evrak-v2.0.5/AKRIM_EVRAK_V2.0.5.zip",
+    "size": 37066884,
+    "sha256": "13116463c42f645b581fed41f1ff7bb1417934cd9df1ad5563ac1738ba8fa5d9",
+    "notes": [
+     "Zip'ten açarken çıkan Python.Runtime hatası giderildi."
+    ]
    }
   ]
  },
- "signature": "LOiXeUzqxt3KReCRc1jsc8l60JpBKs0GK2YIAooDJdtzVzIGquGzcBJ/PVg/mK2rncLZerfKZiqv09APvSXcAQ=="
+ "signature": "+nsthGDQkWPMnR/WmbKhrCa/SpnuwXnVKn3kg5vGY7YJkx9Uv8QBjQ8XYzMl0b1dy4Coz8ufNYkGCRA2ramQCg=="
 }
