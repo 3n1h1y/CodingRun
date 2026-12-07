@@ -2,9 +2,22 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1796638307,
-  "issuedAt": 1796638307,
+  "seq": 1796638767,
+  "issuedAt": 1796638767,
   "items": [
+   {
+    "id": "AKRIM",
+    "name": "AKRİM",
+    "version": "8.0.5",
+    "date": "2026-12-07",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim-v8.0.5/AKRIM_V8.0.5.zip",
+    "size": 599004894,
+    "sha256": "3a1af4c293b0b0ee5e261046c7cfc69760adacd38adf092f2a2473fb26018250",
+    "notes": [
+     "Uyuşmazlık çıkan PDF artık gün klasörüne de iner; adında maildeki ve PDF'teki esas yazar.",
+     "Zip'ten açarken çıkan Python.Runtime hatası giderildi."
+    ]
+   },
    {
     "id": "AKRIM_KEP",
     "name": "AKRİM KEP",
@@ -19,5 +32,5 @@
    }
   ]
  },
- "signature": "UIFgq1G9ssq6WCHKPyCIhgec6Qb714yB3A1oZUWRfOr9cQRgoRMJQMgk6sKBn2PtWRbDGu+AhZvr2o5ECfPtBg=="
+ "signature": "K5ovKAngj2Ln8WAyt6RKyf8GhvkRpskVGmPigEZUpRz99wSg+npXekp+I4iozQHRDDNZdrcpNL6FTDsaxIsjBg=="
 }
