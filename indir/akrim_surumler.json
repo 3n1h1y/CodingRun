@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1796626429,
-  "issuedAt": 1796626429,
+  "seq": 1796627423,
+  "issuedAt": 1796627423,
   "items": [
    {
     "id": "AKRIM",
@@ -47,16 +47,16 @@
    {
     "id": "AKRIM_EVRAK",
     "name": "AKRİM EVRAK",
-    "version": "2.0.4",
-    "date": "2026-12-02",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_evrak-v2.0.4/AKRIM_EVRAK_V2.0.4.zip",
-    "size": 37032362,
-    "sha256": "630e060e589393efc8913e0bd5c080729d07d6dd67883ebba48e07922430f385",
+    "version": "2.0.5",
+    "date": "2026-12-07",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_evrak-v2.0.5/AKRIM_EVRAK_V2.0.5.zip",
+    "size": 601698326,
+    "sha256": "2856006db8709f1fd7ad962e15008b0dd1a6de8a1533131fc170c3658a3bc31e",
     "notes": [
-     "AKRIM_EVRAK_V2.0.4"
+     "Zip'ten açarken çıkan Python.Runtime hatası giderildi."
     ]
    }
   ]
  },
- "signature": "HV6BRiW4Ne2lCTDJIidc0Wnxg27qgfLcn8nVfw3MjC6t3tC2fuPmsFXd+f5kk48Hneig2yMSBJeBTTMCVhyNDA=="
+ "signature": "3QQYRFHVTVyIPbg0/CfslEyDCGjDb/2tyw+a8fa3PtGHb1H0vzRu/1AMqF9UtBYU7EVbdX8xfGEbaWCsoH0oCg=="
 }
