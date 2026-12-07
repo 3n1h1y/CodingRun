@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1796638767,
-  "issuedAt": 1796638767,
+  "seq": 1796642308,
+  "issuedAt": 1796642308,
   "items": [
    {
     "id": "AKRIM",
@@ -21,16 +21,16 @@
    {
     "id": "AKRIM_KEP",
     "name": "AKRİM KEP",
-    "version": "3.0.7",
+    "version": "3.0.8",
     "date": "2026-12-07",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_kep-v3.0.7/AKRIM_KEP_V3.0.7.zip",
-    "size": 601716434,
-    "sha256": "b041de11a08b5193fbcf8ce92d72345abde3908a0a60f6730b47c6f60ebba7d1",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_kep-v3.0.8/AKRIM_KEP_V3.0.8.zip",
+    "size": 601719672,
+    "sha256": "b5a5738be8e4d282dd2c30be288f5f86a79cfffa56fc18b5be3a0fbcc21785b1",
     "notes": [
-     "PTT KEP: e-Devlet girişinden sonra KEP hesabı kendiliğinden seçilir ve gelen kutusu açılır; karar metni asıl iletiden okunur."
+     "PTT KEP girişinin her adımı günlüğe yazılır; takılan adım bildirilir ve giriş kendini toparlar. İşlenmiş iletiler yeniden açılmaz."
     ]
    }
   ]
  },
- "signature": "K5ovKAngj2Ln8WAyt6RKyf8GhvkRpskVGmPigEZUpRz99wSg+npXekp+I4iozQHRDDNZdrcpNL6FTDsaxIsjBg=="
+ "signature": "THgDNxrxY+gL2dSm48z7r4IbQhWiptSpG7S1zRNyv1cVTUL0DN+taRLcoqlJvWn09Y0THvVXJwoBnhY6ybm8DA=="
 }
