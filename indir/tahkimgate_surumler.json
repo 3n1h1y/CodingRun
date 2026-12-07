@@ -2,26 +2,23 @@
  "payload": {
   "type": "releases",
   "product": "TAHKIMGATE",
-  "seq": 1796625309,
-  "issuedAt": 1796625309,
+  "seq": 1796628037,
+  "issuedAt": 1796628037,
   "items": [
    {
     "id": "TAHKIMGATE",
     "name": "TahkimGate SERVER",
-    "version": "19.1.0",
+    "version": "19.1.1",
     "date": "2026-12-07",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.1.0/TAHKIMGATE_V19.1.0.exe",
-    "size": 223560939,
-    "sha256": "7f576ee7382c525f4392c5d0920af09d530361eeeb86b9fa58fa652af2f129c4",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.1.1/TAHKIMGATE_V19.1.1.exe",
+    "size": 223562600,
+    "sha256": "9d30ec4ec0c6e29a390a3fbc9ddf6c09bad9732fd49495e9bce97cd6a97adae2",
     "notes": [
-     "e-Devlet e-imza girişi PIN'e kadar otomatik: işlem kodu E-İmza Uygulaması'na yazılır, DEVAM ve e-Devlet \"Onayla\" adımları geçilir; siz yalnız PIN girip İMZALA'ya basarsınız.",
-     "Giriş tamamlanınca SBM penceresi kendiliğinden arka plana alınır.",
-     "Her gönderen e-posta hesabına birden fazla şablon; Islah ve İtiraz'da gönderirken şablon seçimi.",
-     "İtiraz için \"Hakeme gönder\" e-postası.",
-     "Kayıt klasörü dolunca açık uyarı; yanlış \"lisans iptal listesine ulaşılamadı\" kaydı kaldırıldı."
+     "Hazırla-Gönder: SBM bağlantıyı kestiğinde iş başa dönmeden kaldığı adımdan devam eder; istekler daha aralıklı gönderilir.",
+     "Türkçe harfli PDF adlarında indirme hatası giderildi."
     ]
    }
   ]
  },
- "signature": "WnjSBfRi0XISR2jUAjo7JSTPKfDeHoThlSz7JR7u6I5OZDzDcYMjLrDPVPrbQatKX5Cz4260v6zwdX3SnNRJVTb6hZ3iUftuC8TqCqrA1_PtLumrhnFvZnGaUT1RiqKBdZ0hRYHLWlAowc4QSGZ-jF35UL1lgqSxGEM6AvfbFfxz3XdgabUTNqF3mC2f_Pq6Kn97reLZeSu7F2wry_fsnCtP08tyluxTLbH1JvreDLQaJwwo-J8F_44rRc-ROVRBWCOhjvwoeF8M_C7qJrqXwQd2hIaGUqSdAI9Lyxdg5tdt2qiekptCoYhbPxFWp09GI3Ao38HivyfNcAYRtxQUcg"
+ "signature": "hJsThEjxRsGScPKdbqHFbc-N-T200mI1W6AE513upoD4WkO7SKR1MpEQi9GCzIVQH1ErIgGo3a7dr0E2xO6abvN6VxAxbjn6WGwVtuLGmwYgCY-UUXKUTKdFKo-AZGKBGyMohLiWQdPXv8WYiL_m9Txz3RFWN5tZDuV6IRhs66uWohsdvkFgMDrRq10vX1DbuLMk7aDdfNX74GVL604f_fwtP3PQsbSwsMKHKxF82EVNJW0OZFSPFJV9k2PYxT-lU-cNXdZegguvDOU09bXasC1v9hDJrQRdoIPoJb_L6sno443OTqalkpHM8uYzG_1OqlkyWDPzppfPfiSMgUWW9w"
 }
