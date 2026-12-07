@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1796642308,
-  "issuedAt": 1796642308,
+  "seq": 1796643302,
+  "issuedAt": 1796643302,
   "items": [
    {
     "id": "AKRIM",
@@ -15,6 +15,19 @@
     "sha256": "3a1af4c293b0b0ee5e261046c7cfc69760adacd38adf092f2a2473fb26018250",
     "notes": [
      "Uyuşmazlık çıkan PDF artık gün klasörüne de iner; adında maildeki ve PDF'teki esas yazar.",
+     "Zip'ten açarken çıkan Python.Runtime hatası giderildi."
+    ]
+   },
+   {
+    "id": "AKRIM_SC",
+    "name": "AKRİM SC",
+    "version": "5.0.5",
+    "date": "2026-12-07",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_sc-v5.0.5/AKRIM_SC_V5.0.5.zip",
+    "size": 587615192,
+    "sha256": "8ed7264c0aea5dc1336e8776f1116c4b16d089b36d0b90b4fcd71c4f3fde383e",
+    "notes": [
+     "Üst rozette firma adı yerine yalnız \"TahkimGate: Açık\" yazar.",
      "Zip'ten açarken çıkan Python.Runtime hatası giderildi."
     ]
    },
@@ -32,5 +45,5 @@
    }
   ]
  },
- "signature": "THgDNxrxY+gL2dSm48z7r4IbQhWiptSpG7S1zRNyv1cVTUL0DN+taRLcoqlJvWn09Y0THvVXJwoBnhY6ybm8DA=="
+ "signature": "LOiXeUzqxt3KReCRc1jsc8l60JpBKs0GK2YIAooDJdtzVzIGquGzcBJ/PVg/mK2rncLZerfKZiqv09APvSXcAQ=="
 }
