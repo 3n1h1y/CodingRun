@@ -2,22 +2,22 @@
  "payload": {
   "type": "releases",
   "product": "IMZAGATE",
-  "seq": 1796654137,
-  "issuedAt": 1796654137,
+  "seq": 1796709834,
+  "issuedAt": 1796709834,
   "items": [
    {
     "id": "IMZAGATE",
     "name": "İmzaGate SERVER",
-    "version": "1.8.4",
-    "date": "2026-12-07",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.8.4/IMZAGATE_V1.8.4.zip",
-    "size": 63310240,
-    "sha256": "12122a39115240240b1542906fec38598ddc303cf6a8f6dfed45dbc43659685e",
+    "version": "1.8.5",
+    "date": "2026-12-08",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.8.5/IMZAGATE_V1.8.5.zip",
+    "size": 63312575,
+    "sha256": "f46743ba986799c77d04305ab0c0680480d6fd7bbc6a4ebf36b52c01463acd8b",
     "notes": [
-     "Ofis Masası: Dosya Defteri (not, yapılacak, süre hatırlatması), İşlemlerim, Excel'e aktarma. UYAP kesinti ekranı, Barokart bakiyesi, sabah özeti, yedekten geri yükleme."
+     "\"☰ Ofis Masası\" düğmesi UYAP menüsüne sığar; oturum düşünce son işlem saati; e-Barobirlik kart bakiyesi."
     ]
    }
   ]
  },
- "signature": "vBFZVUHXH9H2OYF8lMUhzQev6R6G8joFnrxUrURHYBw6EqCy9ycLW6L9HIW5qbevH7hxZrbduDJZdCHkpNz8Cg"
+ "signature": "TFAeAdEU-5zan7e0MS24oMrf55EMssY3uMCG8o7Ah7Wj8HNJhJS_7ei5PSgGcypBVVmw_WuZxxHPSBCShZrRCg"
 }
