@@ -2,22 +2,20 @@
  "payload": {
   "type": "releases",
   "product": "IMZAGATE",
-  "seq": 1796709834,
-  "issuedAt": 1796709834,
+  "seq": 1796741499,
+  "issuedAt": 1796741499,
   "items": [
    {
     "id": "IMZAGATE",
     "name": "İmzaGate SERVER",
-    "version": "1.8.5",
+    "version": "1.8.6",
     "date": "2026-12-08",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.8.5/IMZAGATE_V1.8.5.zip",
-    "size": 63312575,
-    "sha256": "f46743ba986799c77d04305ab0c0680480d6fd7bbc6a4ebf36b52c01463acd8b",
-    "notes": [
-     "\"☰ Ofis Masası\" düğmesi UYAP menüsüne sığar; oturum düşünce son işlem saati; e-Barobirlik kart bakiyesi."
-    ]
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.8.6/IMZAGATE_V1.8.6.zip",
+    "size": 63320210,
+    "sha256": "14aecba0bee12c609d7ba8d4589c2168c3a53f4b9e883c212d6abc16d6a0fc20",
+    "notes": []
    }
   ]
  },
- "signature": "TFAeAdEU-5zan7e0MS24oMrf55EMssY3uMCG8o7Ah7Wj8HNJhJS_7ei5PSgGcypBVVmw_WuZxxHPSBCShZrRCg"
+ "signature": "-vT85ajazKkRiXDKAoG08vyR1ukG6-ZMRQgR6oqPHYyDZaRYUFh8QDoM-nj408jcAy9B0c7fN2C-WmclgDObDQ"
 }
