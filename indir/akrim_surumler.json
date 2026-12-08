@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1796643544,
-  "issuedAt": 1796643544,
+  "seq": 1796738224,
+  "issuedAt": 1796738224,
   "items": [
    {
     "id": "AKRIM",
@@ -34,11 +34,11 @@
    {
     "id": "AKRIM_KEP",
     "name": "AKRİM KEP",
-    "version": "3.0.8",
-    "date": "2026-12-07",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_kep-v3.0.8/AKRIM_KEP_V3.0.8.zip",
-    "size": 601719672,
-    "sha256": "b5a5738be8e4d282dd2c30be288f5f86a79cfffa56fc18b5be3a0fbcc21785b1",
+    "version": "3.0.9",
+    "date": "2026-12-08",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_kep-v3.0.9/AKRIM_KEP_V3.0.9.zip",
+    "size": 601728900,
+    "sha256": "9b9abbe8979a692ff9a030bfc7276fb41321a12608ce8d3a45d69e78683cff7c",
     "notes": [
      "PTT KEP girişinin her adımı günlüğe yazılır; takılan adım bildirilir ve giriş kendini toparlar. İşlenmiş iletiler yeniden açılmaz."
     ]
@@ -57,5 +57,5 @@
    }
   ]
  },
- "signature": "+nsthGDQkWPMnR/WmbKhrCa/SpnuwXnVKn3kg5vGY7YJkx9Uv8QBjQ8XYzMl0b1dy4Coz8ufNYkGCRA2ramQCg=="
+ "signature": "hCTPPwaA5mJzTKrBP3JPnp+kbtmE9m0FX5RySczBqDDvhCIOUYZZ8r6zlbs67GCU/VXVozL5QEuU6BKYrsItDA=="
 }
