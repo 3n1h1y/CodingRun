@@ -2,23 +2,22 @@
  "payload": {
   "type": "releases",
   "product": "TAHKIMGATE",
-  "seq": 1796720212,
-  "issuedAt": 1796720212,
+  "seq": 1796804134,
+  "issuedAt": 1796804134,
   "items": [
    {
     "id": "TAHKIMGATE",
     "name": "TahkimGate SERVER",
-    "version": "19.1.4",
-    "date": "2026-12-08",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.1.4/TAHKIMGATE_V19.1.4.exe",
-    "size": 225012376,
-    "sha256": "97d3df86b19ad301c814ce196a026a7400cd90f34508bffe72c665524e76c04a",
+    "version": "19.1.6",
+    "date": "2026-12-09",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.1.6/TAHKIMGATE_V19.1.6.exe",
+    "size": 225018134,
+    "sha256": "3a4da1d8c9cad6b2b0b1580896f0bb823519c4609ecb5880f5594155c277bd70",
     "notes": [
-     "Online Başvuru: \"Dilekçeden doldur\". PDF ya da Word dilekçedeki bilgiler forma kendiliğinden yazılır; dilekçeden gelen alanlar yeşil görünür.",
-     "Gönderilenler: başvuru tamamlanınca yeni adım \"Baro pulu al\". Pul alındıktan sonra durum kendiliğinden sorgulanır."
+     "Ayarlar 11 bölümden aynı düzende 6 başlığa indi."
     ]
    }
   ]
  },
- "signature": "iL6dml7iyUdaiUjSohMr3bw5XNqWGhKSv0gWlxQViy-8vS6ZcVd8J8dmdMxZKGgvGdCOtWdcCXPf5tMfli-u31qGFg08J5IHq-Hl4y_2tYdANcxPPDo0lNPCb7cfFGYWCYA9E9TpnMocYEmoutMRiflR_2eaJPB-9JDQuPR7KOX27GAKHSkqqUvVVEOAJOcBFqdqZk6OFoDKf7UqQuwECs0G-LyH8nWQB6fKcDcUluQXIDBqyjyLRpHCj_JBgV2Liayvtcz2aJYQ0X1ur8ZpyKRkjvPaFAh5Rs6s7ylgZpApianmzHFJVX8W62i-7PT6ZRopg_3pfjb3G7r-6bpvEw"
+ "signature": "B9_efCwC2662OR0ktawooKzfed83dE5GCh_bzlhCGY0aanC9kvQD6g-0kr0j-9FcSk9d9FmI2aiNNDKAoAtzg5DI9tkVCivMt7X83TnwlYgo383KmfH68KJ5Wl5WRF8GNiX4Wrv7bAFsmJYZ_TFoXRnCa_K3d77mPV0Ux4bdCwEG4vc7fWNPLpdtQPzQHcsa9mDmWhr_p5pMyRJ_NDROljGlnFZkAWUSk_WBZlw0aNFWdUSUi5Cda0hMg1-95E3TAlebBrNfCJSHZGP-m6JOx0NjFDi6MVAwPOqpoIUOBZjMNLon0ocypSbmS8Cq10-5jL1PYO4Zi7Mht9DFzizqJw"
 }
