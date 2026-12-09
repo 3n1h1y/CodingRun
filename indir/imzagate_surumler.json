@@ -2,20 +2,23 @@
  "payload": {
   "type": "releases",
   "product": "IMZAGATE",
-  "seq": 1796741499,
-  "issuedAt": 1796741499,
+  "seq": 1796803550,
+  "issuedAt": 1796803550,
   "items": [
    {
     "id": "IMZAGATE",
     "name": "İmzaGate SERVER",
-    "version": "1.8.6",
-    "date": "2026-12-08",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.8.6/IMZAGATE_V1.8.6.zip",
-    "size": 63320210,
-    "sha256": "14aecba0bee12c609d7ba8d4589c2168c3a53f4b9e883c212d6abc16d6a0fc20",
-    "notes": []
+    "version": "1.8.8",
+    "date": "2026-12-09",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.8.8/IMZAGATE_V1.8.8.zip",
+    "size": 63334842,
+    "sha256": "c85da31a48b7cdade89c7c81f71622dccfca00a69de386ead505036644f6321b",
+    "notes": [
+     "Ayarlar 14 bölümden 6 başlığa indi: Genel · Kullanıcılar · Bağlantı · Bildirimler · Araçlar · Lisans ve Yardım.",
+     "Evrak İmzala: imzalı dosya artık \"Cevap dilekçesi_imzali.udf\" adıyla iniyor; \"imzalı\" sözcüğü adın başına değil sonuna ekleniyor."
+    ]
    }
   ]
  },
- "signature": "-vT85ajazKkRiXDKAoG08vyR1ukG6-ZMRQgR6oqPHYyDZaRYUFh8QDoM-nj408jcAy9B0c7fN2C-WmclgDObDQ"
+ "signature": "gcnzY6a6Wg4mEGDTk4fkartvgKBmIpw6PnY-7LO2AlTw71gX-QOhxG-KNViKDVgGoFQty0_cu_HcSThG7iTiCQ"
 }
