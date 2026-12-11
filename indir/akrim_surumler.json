@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1796813396,
-  "issuedAt": 1796813396,
+  "seq": 1796999834,
+  "issuedAt": 1796999834,
   "items": [
    {
     "id": "AKRIM",
@@ -52,8 +52,18 @@
     "notes": [
      "Zip'ten açarken çıkan Python.Runtime hatası giderildi."
     ]
+   },
+   {
+    "id": "AKRIM_UYAP",
+    "name": "AKRİM UYAP",
+    "version": "1.3.0",
+    "date": "2026-12-11",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_uyap-v1.3.0/AKRIM_UYAP_V1.3.0.zip",
+    "size": 74160394,
+    "sha256": "67a2c4a9ab5c2b462013f83d9e94fa1591eb18b8c26134216b111a8d913a86c4",
+    "notes": []
    }
   ]
  },
- "signature": "nGqUS+yunLSJ824PmgCS+NiLEXDAKhnPdAadRfOvcD3VVDjPgd8R6qIOT+3x0BBcTJMdetcSN0/NYQmfOHo6Aw=="
+ "signature": "zAZNxGncaF+VugX4mgsYDRxRCaAQU2Aa4g8NJrW9sqlEF6Kv1zqZdYou4c3/K9OW/SajhhVBpwl/PTnu03x9Dw=="
 }
