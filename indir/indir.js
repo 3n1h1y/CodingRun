@@ -11,7 +11,17 @@
         AKRIM_SC: { icon: 'akrim_sc_ikon.png', sub: 'Sigorta şirketi cevabı indirme merkezi' },
         AKRIM_KEP: { icon: 'akrim_kep_ikon.png', sub: 'KEP karar indirme merkezi' },
         AKRIM_EVRAK: { icon: 'akrim_evrak_ikon.png', sub: 'Sigorta evrakı indirme merkezi' },
+        AKRIM_UYAP: { icon: 'akrim_uyap_ikon.png', sub: 'UYAP dekont ve makbuz indirme merkezi' },
     };
+    // V11: tabloda olmayan programda logo ve kısa açıklama imzalı listeden (Lisans Yöneticisi 2.2.2 "Logo" alanı)
+    const OKICON = v => typeof v === 'string' && v.length <= 90000 && /^data:image\/png;base64,[A-Za-z0-9+/=]+$/.test(v) ? v : '';
+    const OKSUB = v => typeof v === 'string' ? v.trim().slice(0, 80) : '';
+    function legacyMeta(x) {
+        const m = META[x.id];
+        if (m) return { ...m, sub: OKSUB(x.sub) || m.sub, customIcon: OKICON(x.icon_data) };
+        return { icon: '../favicon.ico', sub: OKSUB(x.sub), customIcon: OKICON(x.icon_data) };
+    }
+
     const SAFE_URL = /^https:\/\/(github\.com\/3n1h1y\/CodingRun\/releases\/download\/|objects\.githubusercontent\.com\/)/;
     const tpl = document.getElementById('rowTpl');
     const pulse = document.getElementById('dlPulse');
@@ -31,11 +41,12 @@
         const p = (env && env.payload) || {};
         if (p.type !== 'releases') return [];
         return (p.items || []).filter(x => x && SAFE_URL.test(String(x.url || '')))
-            .map(x => ({ ...x, ...(META[x.id] || { icon: '../favicon.ico', sub: '' }), family: fam }));
+            .map(x => ({ ...x, ...legacyMeta(x), family: fam }));
     }
 
     // CodingRun katalog v1: bağımsız yayınlar; eski imzalı listeler değişmez.
-    const RESERVED = new Set(Object.keys(META));
+    // Eski imzalı listelere ayrılmış kimlikler (V11: META'ya eklenen AKRIM_UYAP katalogda da yayınlanabilir)
+    const RESERVED = new Set(['TAHKIMGATE', 'IMZAGATE', 'AKRIM', 'AKRIM_SC', 'AKRIM_KEP', 'AKRIM_EVRAK']);
     const CATALOG = 'codingrun_katalog.json';
     const repoAsset = /^https:\/\/github\.com\/3n1h1y\/CodingRun\/releases\/download\/cr-publish-[a-z0-9-]+\/[a-zA-Z0-9._-]+\.(zip|exe)$/i;
     async function loadCatalog() {
@@ -53,7 +64,8 @@
                 !Number.isSafeInteger(x.size) || x.size <= 0 || !/^\d{4}-\d{2}-\d{2}$/.test(String(x.date || '')) ||
                 !Array.isArray(x.notes) || !x.notes.every(n => typeof n === 'string')) return false;
             seen.add(x.id); return true;
-        }).map(x => ({...x, family: 'catalog', icon: typeof x.icon === 'string' && /^[a-z0-9_]+_ikon\.png$/.test(x.icon) ? x.icon : '../favicon.ico',
+        }).map(x => ({...x, family: 'catalog', sub: x.sub || (META[x.id] || {}).sub || '',
+            icon: typeof x.icon === 'string' && /^[a-z0-9_]+_ikon\.png$/.test(x.icon) ? x.icon : (META[x.id] || {}).icon || '../favicon.ico',
             customIcon: typeof x.icon_data === 'string' && x.icon_data.length <= 90000 && /^data:image\/png;base64,[A-Za-z0-9+/=]+$/.test(x.icon_data) ? x.icon_data : ''}));
     }
     function renderCatalog(items, legacy) {
