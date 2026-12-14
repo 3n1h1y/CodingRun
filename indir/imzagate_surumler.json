@@ -2,23 +2,20 @@
  "payload": {
   "type": "releases",
   "product": "IMZAGATE",
-  "seq": 1796803550,
-  "issuedAt": 1796803550,
+  "seq": 1797253347,
+  "issuedAt": 1797253347,
   "items": [
    {
     "id": "IMZAGATE",
     "name": "İmzaGate SERVER",
-    "version": "1.8.8",
-    "date": "2026-12-09",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.8.8/IMZAGATE_V1.8.8.zip",
-    "size": 63334842,
-    "sha256": "c85da31a48b7cdade89c7c81f71622dccfca00a69de386ead505036644f6321b",
-    "notes": [
-     "Ayarlar 14 bölümden 6 başlığa indi: Genel · Kullanıcılar · Bağlantı · Bildirimler · Araçlar · Lisans ve Yardım.",
-     "Evrak İmzala: imzalı dosya artık \"Cevap dilekçesi_imzali.udf\" adıyla iniyor; \"imzalı\" sözcüğü adın başına değil sonuna ekleniyor."
-    ]
+    "version": "1.9.3",
+    "date": "2026-12-14",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.9.3/IMZAGATE_V1.9.3.zip",
+    "size": 63533951,
+    "sha256": "a37e041ddc0aafe7470bddddb9599720acd45bbc382330d5a7b211cadd3bb153",
+    "notes": []
    }
   ]
  },
- "signature": "gcnzY6a6Wg4mEGDTk4fkartvgKBmIpw6PnY-7LO2AlTw71gX-QOhxG-KNViKDVgGoFQty0_cu_HcSThG7iTiCQ"
+ "signature": "fqTn7gPWn4RifZ4ryPM4UaT69vCw4QBmN15MKaio4O3KnwxHSLrS0O-aTrbKHNyTc3JvgfqfT_YH8KbM8QL7AQ"
 }
