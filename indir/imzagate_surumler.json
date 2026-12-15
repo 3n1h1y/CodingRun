@@ -2,20 +2,20 @@
  "payload": {
   "type": "releases",
   "product": "IMZAGATE",
-  "seq": 1797253347,
-  "issuedAt": 1797253347,
+  "seq": 1797326509,
+  "issuedAt": 1797326509,
   "items": [
    {
     "id": "IMZAGATE",
     "name": "İmzaGate SERVER",
-    "version": "1.9.3",
-    "date": "2026-12-14",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.9.3/IMZAGATE_V1.9.3.zip",
-    "size": 63533951,
-    "sha256": "a37e041ddc0aafe7470bddddb9599720acd45bbc382330d5a7b211cadd3bb153",
+    "version": "1.9.5",
+    "date": "2026-12-15",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/imzagate-v1.9.5/IMZAGATE_V1.9.5.zip",
+    "size": 63537086,
+    "sha256": "a86194580203dfe75e8777e1f53e573a24601d2296f406447938f935546a3648",
     "notes": []
    }
   ]
  },
- "signature": "fqTn7gPWn4RifZ4ryPM4UaT69vCw4QBmN15MKaio4O3KnwxHSLrS0O-aTrbKHNyTc3JvgfqfT_YH8KbM8QL7AQ"
+ "signature": "6w7HSZ6qqSbJyuXeWJHaytGKMmye6bm_yZ3d9Aq69WgH2cNqaSXpFVrshqy6-o14KY5IA-T1zoCcTIZ5SuKvCQ"
 }
