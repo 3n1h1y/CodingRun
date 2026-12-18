@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1797401510,
-  "issuedAt": 1797401510,
+  "seq": 1797595778,
+  "issuedAt": 1797595778,
   "items": [
    {
     "id": "AKRIM",
@@ -70,5 +70,5 @@
    }
   ]
  },
- "signature": "c52iEaXPKf0McSOGtgqnqX331Ye8lO3vFFphQE+k9/gSyHL0fOGwtfw+cNTsvgc2iD0ogHPLZgQOswwy8iAOBw=="
+ "signature": "4DQwdd7ygIrUd2O3g2J3b4ArTC9zmbNIWO44eCWr/aWodLK4SlSTpCB/ZQr1nzmGsXkXQWagAghgBOo/Kyw2Dw=="
 }
