@@ -2,20 +2,20 @@
  "payload": {
   "type": "releases",
   "product": "TAHKIMGATE",
-  "seq": 1797343122,
-  "issuedAt": 1797343122,
+  "seq": 1797718521,
+  "issuedAt": 1797718521,
   "items": [
    {
     "id": "TAHKIMGATE",
     "name": "TahkimGate SERVER",
-    "version": "19.1.8",
-    "date": "2026-12-15",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.1.8/TAHKIMGATE_V19.1.8.exe",
-    "size": 225267010,
-    "sha256": "490022132686329fb47fd12efac414902c9cecd547806dbfba54fd924a0471ec",
+    "version": "19.2.1",
+    "date": "2026-12-20",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/tahkimgate-v19.2.1/TAHKIMGATE_V19.2.1.exe",
+    "size": 225520027,
+    "sha256": "d198643ad91b5ffeb3cfbdfc2c980498feebc360b0c5d71457d4780072480528",
     "notes": []
    }
   ]
  },
- "signature": "L6FvE1VudfPdud6zZC4ODg9Tj7LSflP3RWJlNcQy_JDDBLrenWKsxYEpspzmGmcNcfRDCFzybEEceBfbJZbIGZq1j34XijD-Ce4os1ZD7_fD4TyqAk65m2cmzgp72e6vNAUBW2S01JCnME4yv4qpylMfRL3d7SNwn4JirV487C-MBM2E28iGiSbSnkAXRxgmRdOLhwtCcCqJBa_ZqThZKemVgikcTfsA_3DXUjtOGuJ11vYASWFCjpTrDgMi7Wwp2TTy-Cn-7_COHz0jMvT8dQXLBDBOlYHnuCqfx7y008OgBcE9ChULdwTkJygecGvxnZrmdxQ--UvC4MN99honNg"
+ "signature": "MdmQqZ_v-4WgOgmxewQ_FqOTDZkCpHqkLoW8AcZWixb76t4rKjJX3xwUhWHuCW1WXS8Dm3pdt0NwlW0yJDEjYVGkR6i19TaJLWZV_qbOB4Y1TnhKYfbK2lwau0i8U5ucOH4dFWbom0grFd4OHGcz4W5nR1tRA2y7H2UbkPIbFZZog_7Z9drHjuItNHWzBtC4e10cymDFM1it7PlvDH0l_xKBIviBW7WRS-8oQ4Wa0ot5l_yVMRm0e2KJ_CYQQciaN6L0eytusuS9FQKFBLVMqMdFfPYa37HIpjX6GaOeOtSAnyzMhMUAp094ybwVORSd5grpRh1_pcjJWuVJLHWabg"
 }
