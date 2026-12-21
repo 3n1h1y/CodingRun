@@ -83,11 +83,27 @@
         });
         return accepted;
     }
+    // V15: ortak Gate ürün logoları; imzalı listeler ve katalog içerikleri değiştirilmez.
+    const GATE_LOGOS = new Map([
+        ['TAHKIMGATE','tahkimgate'], ['TAHKIMGATESERVER','tahkimgate'],
+        ['IMZAGATE','imzagate'], ['IMZAGATESERVER','imzagate'],
+        ['OFISGATE','ofisgate'], ['OFISGATESERVER','ofisgate']
+    ]);
+    const gateKey = value => String(value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    const gateLogo = p => GATE_LOGOS.get(gateKey(p.id)) || GATE_LOGOS.get(gateKey(p.name));
     function row(p) {
         const li = tpl.content.firstElementChild.cloneNode(true);
         const img = li.querySelector('.dl-ic');
-        img.src = p.customIcon || (p.icon.startsWith('..') ? p.icon : '../assets/' + p.icon);
-        img.addEventListener('error', () => { img.src = '../favicon.ico'; }, { once: true });
+        const official = gateLogo(p);
+        img.src = official ? '../assets/' + official + '_logo.svg' : p.customIcon || (p.icon.startsWith('..') ? p.icon : '../assets/' + p.icon);
+        if (official) {
+            img.addEventListener('error', () => {
+                img.addEventListener('error', () => { img.src = '../favicon.ico'; }, { once: true });
+                img.src = '../assets/' + official + '_ikon.png';
+            }, { once: true });
+        } else {
+            img.addEventListener('error', () => { img.src = '../favicon.ico'; }, { once: true });
+        }
         li.querySelector('.dl-name').textContent = p.name;
         li.querySelector('.dl-sub').textContent = p.sub || '';
         li.querySelector('.dl-ver b').textContent = 'Sürüm ' + p.version;
