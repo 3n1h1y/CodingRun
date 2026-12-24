@@ -34,6 +34,40 @@ document.addEventListener('DOMContentLoaded', () => {
         cards.forEach(c => { c.hidden = !(f === 'all' || c.dataset.cat === f); });
     }));
 
+    // Nasıl çalışır: program seçimi (#nasil-akrim gibi bağlantılar doğrudan o programı açar)
+    const nc = document.getElementById('ncGrid');
+    if (nc) {
+        const tabs = [...nc.querySelectorAll('[data-nc]')];
+        const sec = (id, kaydir) => {
+            if (!tabs.some(b => b.dataset.nc === id)) return;
+            tabs.forEach(b => {
+                const on = b.dataset.nc === id;
+                b.setAttribute('aria-selected', on ? 'true' : 'false');
+                b.tabIndex = on ? 0 : -1;
+                document.getElementById('nasil-' + b.dataset.nc).hidden = !on;
+                if (on && nc.querySelector('.nc-list').scrollWidth > nc.querySelector('.nc-list').clientWidth) {
+                    const l = nc.querySelector('.nc-list'); l.scrollLeft = b.offsetLeft - l.offsetLeft - 24;
+                }
+            });
+            if (kaydir) document.getElementById('nasil-calisir').scrollIntoView();
+        };
+        tabs.forEach((b, i) => {
+            b.addEventListener('click', () => { sec(b.dataset.nc); history.replaceState(null, '', '#nasil-' + b.dataset.nc); });
+            b.addEventListener('keydown', e => {
+                const y = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+                if (!y) return;
+                e.preventDefault();
+                const h = tabs[(i + y + tabs.length) % tabs.length]; h.focus(); h.click();
+            });
+        });
+        document.querySelectorAll('[data-nasil]').forEach(a => a.addEventListener('click', e => {
+            e.preventDefault(); sec(a.dataset.nasil, true); history.replaceState(null, '', '#nasil-' + a.dataset.nasil);
+        }));
+        const adresten = () => { const m = /^#nasil-(.+)$/.exec(location.hash); if (m && m[1] !== 'calisir') { sec(m[1], true); return true; } return false; };
+        if (!adresten()) sec('tahkimgate');
+        window.addEventListener('hashchange', adresten);
+    }
+
     // Ekran görüntüsünü büyüt
     const lb = document.getElementById('lightbox');
     if (lb) {
