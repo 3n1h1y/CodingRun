@@ -41,8 +41,8 @@
     },
     {
       "id": "UPLOADHUP",
-      "name": "UploadHub",
-      "sub": "Başvuru Dekontlarını HTS'ye Yükler",
+      "name": "UploadHub-TahkimHarç",
+      "sub": "Başvuru Harç Dekontlarını HTS'ye Yükler",
       "category": "Diğer Programlar",
       "version": "1.0.3",
       "notes": [],
@@ -64,7 +64,8 @@
             "Tüm Bankaların Dekontlarını Tanır."
           ]
         }
-      ]
+      ],
+      "icon": "default"
     }
   ],
   "unlisted": []
