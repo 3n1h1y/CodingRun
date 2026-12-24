@@ -31,7 +31,7 @@
     },
     {
       "id": "UPLOADHUB_EVRAK",
-      "name": "UploadHub-Evrak",
+      "name": "UploadHub-EvrakYükle",
       "sub": "HTS'ye Evrak Yüklüyor",
       "category": "Diğer Programlar",
       "version": "1.0.8",
@@ -57,7 +57,8 @@
           "date": "2026-12-22",
           "notes": []
         }
-      ]
+      ],
+      "icon": "default"
     },
     {
       "id": "UPLOADHUB_BILIRKISIUCRETI",
