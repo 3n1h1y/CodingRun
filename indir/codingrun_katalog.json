@@ -3,7 +3,7 @@
   "items": [
     {
       "id": "UPLOADHUP",
-      "name": "UploadHup",
+      "name": "UploadHub",
       "sub": "Başvuru Dekontlarını HTS'ye Yükler",
       "category": "Diğer Programlar",
       "version": "1.0.2",
@@ -21,7 +21,8 @@
             "Tüm Bankaların Dekontlarını Tanır."
           ]
         }
-      ]
+      ],
+      "icon": "default"
     },
     {
       "id": "UPLOADHUB_EVRAK",
@@ -61,5 +62,6 @@
       "date": "2026-12-22",
       "url": "https://github.com/3n1h1y/CodingRun/releases/download/cr-publish-uploadhub-bilirkisiucreti-v1-0-0/UPLOADHUB_BILIRKISIUCRETI-1.0.0.exe"
     }
-  ]
+  ],
+  "unlisted": []
 }
