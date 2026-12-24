@@ -2,8 +2,8 @@
  "payload": {
   "type": "releases",
   "product": "AKRIM",
-  "seq": 1798107359,
-  "issuedAt": 1798107359,
+  "seq": 1798107703,
+  "issuedAt": 1798107703,
   "items": [
    {
     "id": "AKRIM",
@@ -19,9 +19,9 @@
    {
     "id": "AKRIM_SC",
     "name": "AKRİM SC",
-    "version": "5.0.7",
-    "date": "2026-12-23",
-    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_sc-v5.0.7/AKRIM_SC_V5.0.7.zip",
+    "version": "5.0.9",
+    "date": "2026-12-24",
+    "url": "https://github.com/3n1h1y/CodingRun/releases/download/akrim_sc-v5.0.9/AKRIM_SC_V5.0.9.zip",
     "size": 718186066,
     "sha256": "524698be6e54b9be6549c9e3ea186656d4604d6136ea7382b4a38838c16d74d1",
     "notes": [],
@@ -64,5 +64,5 @@
    }
   ]
  },
- "signature": "5GeqiDO51vUOl5tUw1yN2Q15WasEWwLdcu0eh1sxMSE/Qs2ia/6lLBYw8CKdnK1WBayvNXZKXk+oTnfzyYS2DQ=="
+ "signature": "01OHMHEVWlbzzPyUSQdyCf9BHeD40oCYt+ISo84kbud5zcV8nunpjLiNWuBXlFVsRNqAETjsjIPBBjEiswrKAQ=="
 }
