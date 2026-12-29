@@ -1,0 +1,10 @@
+{
+  "payload": {
+    "type": "renewal",
+    "product": "OFISGATE",
+    "seq": 1798539965,
+    "issuedAt": 1798539965,
+    "items": []
+  },
+  "signature": "ngkknI4GDqcPIXCHHB7tWa_U-fkGfZpMKsq0PFFjAuJ7fHmvIEPzSBHHSx1ablwWBTz23twqna9bWrBaMrqtDA"
+}
