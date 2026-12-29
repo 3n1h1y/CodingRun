@@ -1,0 +1,10 @@
+{
+  "payload": {
+    "type": "revocation",
+    "product": "OFISGATE",
+    "seq": 1798539965,
+    "issuedAt": 1798539965,
+    "revoked": []
+  },
+  "signature": "Z4t_ANtmnlIKZRR1hP4DmDgZSeDohcdvbwiUFuWa1yD7QSjnFLcLA4a1LzlPK085xvIQgIJi_s7wrCE2iCZuBQ"
+}
